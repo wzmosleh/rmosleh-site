@@ -1,7 +1,11 @@
 {
   "etablissement": "lissane",
   "nom": "BTS SRI",
-  "modules": ["Développement et applications informatiques", "Architecture des ordinateurs", "Conception et bases de données", "Analyse informatique (Merise)", "Algorithmique", "Langage C", "Programmation orientée objet (Java)", "Python"],
+  "modules": [
+    "Développement et applications informatiques (langage C, Python, POO en Java)",
+    "Architecture et technologies des ordinateurs",
+    "Bases de données"
+  ],
   "annee": "2026-2027",
   "active": true
 }

@@ -1,1 +1,9 @@
-{ "etablissement": "est", "nom": "DUT RC S1", "modules": ["Algorithmique", "Langage C"], "annee": "2026-2027", "active": true }
+{
+  "etablissement": "est",
+  "nom": "DUT RC S1",
+  "modules": [
+    "Algorithmique et programmation en langage C"
+  ],
+  "annee": "2026-2027",
+  "active": true
+}

@@ -111,11 +111,9 @@ Exemple : « Contrôle écrit d'algorithmique, DUT RC S1 et DUT SDIA S1, mercred
   - professeur de l'enseignement secondaire qualifiant (1er grade depuis octobre 2025) ;
   - professeur vacataire à l'EST Laâyoune depuis 2026, en DUT Réseaux et Cybersécurité et DUT Sciences des Données et Intelligence Artificielle (algorithmique, langage C).
 - Modules enseignés en BTS :
-  - Développement et applications informatiques ;
-  - Architecture des ordinateurs ;
-  - Conception et bases de données ;
-  - Analyse informatique (Merise) ;
-  - algorithmique, langage C, programmation orientée objet en Java, Python.
+  - Développement et applications informatiques (langage C, Python, programmation orientée objet en Java) ;
+  - Architecture et technologies des ordinateurs ;
+  - Bases de données.
 - Certifications Samsung : intelligence artificielle (2024) ; machine learning et deep learning (2026).
 - Également enseigné : Machine Learning et Deep Learning.
 - Compétences :

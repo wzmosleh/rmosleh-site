@@ -11,8 +11,8 @@
       "poste_en": "Part-time lecturer, DUT programmes",
       "etablissement_fr": "École Supérieure de Technologie (EST), Laâyoune",
       "etablissement_en": "École Supérieure de Technologie (EST), Laâyoune",
-      "description_fr": "Algorithmique et langage C.\nFilières : Réseaux et Cybersécurité, Sciences des Données et Intelligence Artificielle.",
-      "description_en": "Algorithms and C programming.\nProgrammes: Networks and Cybersecurity, Data Science and Artificial Intelligence."
+      "description_fr": "DUT Réseaux et Cybersécurité : algorithmique et programmation en langage C.\nDUT Sciences des Données et Intelligence Artificielle : algorithmique et langage C.",
+      "description_en": "DUT in Networks and Cybersecurity: algorithms and programming in C.\nDUT in Data Science and Artificial Intelligence: algorithms and C language."
     },
     {
       "de": "2019",
@@ -21,8 +21,8 @@
       "poste_en": "Computer science teacher, BTS SRI programme",
       "etablissement_fr": "Centre de BTS, Lycée Lissane Eddine Ben Al Khatib, Laâyoune",
       "etablissement_en": "BTS centre, Lycée Lissane Eddine Ben Al Khatib, Laâyoune",
-      "description_fr": "Programmation : algorithmique, langage C, programmation orientée objet en Java, Python.\nConception et architecture : bases de données, analyse informatique (Merise), architecture des ordinateurs.\nGrade : professeur de l’enseignement secondaire qualifiant, premier grade depuis octobre 2025.",
-      "description_en": "Programming: algorithms, C language, object-oriented programming in Java, Python.\nDesign and architecture: databases, systems analysis (Merise), computer architecture.\nRank: upper secondary school teacher, first grade since October 2025."
+      "description_fr": "Développement et applications informatiques : langage C, Python, programmation orientée objet en Java.\nArchitecture et technologies des ordinateurs.\nBases de données.\nGrade : professeur de l’enseignement secondaire qualifiant, premier grade depuis octobre 2025.",
+      "description_en": "Software development and applications: C language, Python, object-oriented programming in Java.\nComputer architecture and technologies.\nDatabases.\nRank: upper secondary school teacher, first grade since October 2025."
     },
     {
       "de": "2016",
