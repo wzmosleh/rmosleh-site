@@ -7,7 +7,7 @@ eleventyComputed:
   description: "{{ cv | tr('profil', lang) | safe }}"
 ---
 {% from "icone.njk" import icone %}
-<p class="cv-telecharger"><a class="bouton" href="/documents/cv-rachid-mosleh{{ '-en' if lang == 'en' }}.pdf">{{ t.pdf }}</a></p>
+<p class="cv-telecharger"><a class="bouton" href="/documents/cv-rachid-mosleh{{ '-en' if lang == 'en' }}.pdf?v={{ versionPdf }}">{{ t.pdf }}</a></p>
 <div class="cv">
 <header class="cv-tete">
 <div>
