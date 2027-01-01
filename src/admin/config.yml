@@ -190,7 +190,7 @@ collections:
           - { name: intro_en, label: Présentation (anglais), widget: text }
           - { name: photo, label: Photo, widget: image, required: false }
           - { name: courriel, label: Courriel, widget: string }
-          - { name: telephone, label: Téléphone (public), widget: string, required: false, hint: "Un numéro écrit ici est visible par tout le monde, sur le site et dans le PDF. Laisser vide pour ne pas le publier." }
+          - { name: telephone, label: Téléphone (affiché dans le CV), widget: string, required: false, hint: "Un numéro écrit ici est visible par tout le monde, dans la page CV et dans le PDF. Laisser vide pour ne pas le publier." }
           - { name: linkedin, label: Lien LinkedIn, widget: string, required: false, pattern: ["^https://", "Coller l'adresse complète du profil, qui commence par https://"] }
           - { name: github, label: Lien GitHub, widget: string, required: false, pattern: ["^https://", "L'adresse doit commencer par https://"] }
           - name: liens

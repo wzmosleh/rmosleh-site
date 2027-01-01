@@ -6,6 +6,7 @@ permalink: "{{ chemin | adresse(lang) }}"
 eleventyComputed:
   description: "{{ cv | tr('profil', lang) | safe }}"
 ---
+{% from "icone.njk" import icone %}
 <p class="cv-telecharger"><a class="bouton" href="/documents/cv-rachid-mosleh{{ '-en' if lang == 'en' }}.pdf">{{ t.pdf }}</a></p>
 <div class="cv">
 <header class="cv-tete">
@@ -13,10 +14,10 @@ eleventyComputed:
 <h1>{{ profil.nom }}</h1>
 <p class="cv-accroche">{{ cv | tr("accroche", lang) }}</p>
 <ul class="cv-contact">
-<li>{{ t.ville }}</li>
-<li><a href="mailto:{{ profil.courriel }}">{{ profil.courriel }}</a></li>
-{% if profil.telephone %}<li>{{ profil.telephone }}</li>{% endif %}
-{% for l in [site.url if "github.io" not in site.url else "", profil.linkedin, profil.github] %}{% set u = l | lienWeb %}{% if u %}<li><a href="{{ u }}">{{ u | replace("https://", "") | replace("www.", "") }}</a></li>
+<li>{{ icone("lieu") }}{{ t.ville }}</li>
+{% if profil.telephone %}<li>{{ icone("telephone") }}<a href="tel:{{ profil.telephone | replace(" ", "") }}">{{ profil.telephone }}</a></li>
+{% endif %}<li>{{ icone("courriel") }}<a href="mailto:{{ profil.courriel }}">{{ profil.courriel }}</a></li>
+{% for l in [{ nom: "site", url: site.url if "github.io" not in site.url else "" }, { nom: "linkedin", url: profil.linkedin }] %}{% set u = l.url | lienWeb %}{% if u %}<li>{{ icone(l.nom) }}<a href="{{ u }}">{{ u | replace("https://", "") | replace("www.", "") }}</a></li>
 {% endif %}{% endfor %}</ul>
 </div>
 {% if profil.photo %}<img src="{{ profil.photo }}" alt="{{ profil.nom }}" loading="eager" sizes="9rem">{% endif %}

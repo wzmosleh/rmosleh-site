@@ -126,6 +126,8 @@ math[display="block"] { overflow-x: auto; margin: 1rem 0; }
 .cv-tete img { width: 9rem; height: 11rem; object-fit: cover; }
 .cv-accroche { font-size: 1.2rem; margin-bottom: 0.75rem; }
 .cv-contact { display: flex; flex-wrap: wrap; gap: 0.1rem 1.5rem; list-style: none; margin: 0; padding: 0; }
+.cv-contact li { display: flex; align-items: center; gap: 0.4rem; }
+.icone { flex: none; width: 1.05em; height: 1.05em; fill: none; stroke: var(--couleur); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .cv section { margin-top: 2rem; }
 .cv h2 { border-bottom: 2px solid var(--couleur); padding-bottom: 0.3rem; margin-bottom: 0.9rem; }
 .cv p { margin: 0; }

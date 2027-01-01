@@ -41,6 +41,7 @@ Présentation de la page CV :
 - titre professionnel, profil court, photo ;
 - expérience et formation de la plus récente à la plus ancienne, dates à droite ;
 - ordre : profil, expérience, formation, compétences, langues ;
+- contacts : lieu, téléphone (CV seulement), courriel, site et LinkedIn, chacun avec une petite icône qui a un sens ; pas de lien GitHub pour l'instant ;
 - les réalisations en cours de développement restent cachées sur tout le site ; « Publier sur le site » les affiche une fois terminées ;
 - une réalisation n'entre dans le CV que si « Afficher dans le CV » est activé, une fois terminée et officielle ;
 - compétences par groupes (pédagogie, programmation, web, conception et données, IA, systèmes et réseaux), sans note ni barre de niveau ;
