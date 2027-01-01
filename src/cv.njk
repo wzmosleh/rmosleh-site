@@ -3,6 +3,8 @@ pagination: { data: langues, size: 1, addAllPagesToCollections: true, alias: lan
 cle: cv
 chemin: cv/
 permalink: "{{ chemin | adresse(lang) }}"
+eleventyComputed:
+  description: "{{ cv | tr('profil', lang) | safe }}"
 ---
 <p class="cv-telecharger"><a class="bouton" href="/documents/cv-rachid-mosleh{{ '-en' if lang == 'en' }}.pdf">{{ t.pdf }}</a></p>
 <div class="cv">
@@ -40,6 +42,12 @@ permalink: "{{ chemin | adresse(lang) }}"
 {% if eta or ville or mention %}<p class="lieu">{{ eta }}{% if eta and ville %}, {% endif %}{{ ville }}{% if mention %}{% if eta or ville %}, {% endif %}{{ "Mention " if lang == "fr" }}{{ mention }}{% endif %}</p>{% endif %}
 </article>
 {% endfor %}</section>
+<section>
+<h2>{{ t.competences }}</h2>
+<dl class="cv-competences">
+{% for c in cv.competences %}<div><dt>{{ c | tr("groupe", lang) }}</dt><dd>{{ c | tr("elements", lang) | join(", ") }}</dd></div>
+{% endfor %}</dl>
+</section>
 {% if contenu.realisations.length %}<section>
 <h2>{{ t.titres.realisations }}</h2>
 {% for r in contenu.realisations %}<article class="cv-ligne">
@@ -51,12 +59,6 @@ permalink: "{{ chemin | adresse(lang) }}"
 <h2>{{ bloc.titre }}</h2>
 {% for c in bloc.liste %}<article class="cv-ligne"><h3>{{ c.titre }}</h3><p class="date">{{ c.annee }}</p>{% if c.detail %}<p class="lieu">{{ c.detail }}</p>{% endif %}</article>
 {% endfor %}</section>{% endif %}{% endfor %}
-<section>
-<h2>{{ t.competences }}</h2>
-<dl class="cv-competences">
-{% for c in cv.competences %}<div><dt>{{ c | tr("groupe", lang) }}</dt><dd>{{ c | tr("elements", lang) | join(", ") }}</dd></div>
-{% endfor %}</dl>
-</section>
 <section>
 <h2>{{ t.langues }}</h2>
 <p>{% for l in cv.langues %}{% set niveau = l | tr("niveau", lang) %}{{ l | tr("langue", lang) }}{% if niveau %} ({{ niveau }}){% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</p>

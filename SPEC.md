@@ -40,7 +40,9 @@ Présentation de la page CV :
 - mise en page de CV professionnel, sur une seule colonne, lisible par les logiciels de recrutement (ATS) ;
 - titre professionnel, profil court, photo ;
 - expérience et formation de la plus récente à la plus ancienne, dates à droite ;
-- compétences par groupes ;
+- ordre : profil, expérience, formation, compétences, réalisations, langues ;
+- compétences par groupes (pédagogie, programmation, web, conception et données, IA, systèmes et réseaux), sans note ni barre de niveau ;
+- le projet de doctorat n'apparaît pas dans le CV tant qu'il n'a pas commencé ;
 - impression propre en noir et blanc, en A4.
 
 Le PDF est généré à partir des mêmes données (pas de double saisie).
