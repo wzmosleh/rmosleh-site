@@ -17,12 +17,12 @@
     {
       "de": "2019",
       "a": "",
-      "poste_fr": "Enseignant d’informatique en BTS Systèmes et réseaux informatiques (SRI)",
-      "poste_en": "Computer science teacher, BTS in Computer Systems and Networks (SRI)",
-      "etablissement_fr": "Centre de BTS, Lycée Lissane Eddine Ben Al Khatib, Laâyoune",
-      "etablissement_en": "BTS centre, Lycée Lissane Eddine Ben Al Khatib, Laâyoune",
-      "description_fr": "Développement et applications informatiques : langage C, Python, programmation orientée objet en Java.\nArchitecture et technologies des ordinateurs.\nBases de données.\nGrade : professeur de l’enseignement secondaire qualifiant, premier grade depuis octobre 2025.",
-      "description_en": "Software development and applications: C language, Python, object-oriented programming in Java.\nComputer architecture and technologies.\nDatabases.\nRank: upper secondary school teacher, first grade since October 2025."
+      "poste_fr": "Enseignant d’informatique au centre de BTS",
+      "poste_en": "Computer science teacher, BTS centre",
+      "etablissement_fr": "Lycée Lissane Eddine Ben Al Khatib, Laâyoune",
+      "etablissement_en": "Lycée Lissane Eddine Ben Al Khatib, Laâyoune",
+      "description_fr": "Filière : Systèmes et réseaux informatiques (SRI).\nDéveloppement et applications informatiques : langage C, Python, programmation orientée objet en Java.\nArchitecture et technologies des ordinateurs.\nBases de données.\nGrade : professeur de l’enseignement secondaire qualifiant, premier grade depuis octobre 2025.",
+      "description_en": "Programme: Computer Systems and Networks (SRI).\nSoftware development and applications: C language, Python, object-oriented programming in Java.\nComputer architecture and technologies.\nDatabases.\nRank: upper secondary school teacher, first grade since October 2025."
     },
     {
       "de": "2016",
