@@ -20,7 +20,7 @@ eleventyComputed:
 {% for l in [{ nom: "site", url: site.url if "github.io" not in site.url else "" }, { nom: "linkedin", url: profil.linkedin }] %}{% set u = l.url | lienWeb %}{% if u %}<li>{{ icone(l.nom) }}<a href="{{ u }}">{{ u | replace("https://", "") | replace("www.", "") }}</a></li>
 {% endif %}{% endfor %}</ul>
 </div>
-{% if profil.photo %}<img src="{{ profil.photo }}" alt="{{ profil.nom }}" loading="eager" sizes="9rem">{% endif %}
+{% if profil.photo %}<img src="{{ profil.photo }}" alt="{{ profil.nom }}" loading="eager" sizes="9rem" draggable="false" eleventy:widths="320">{% endif %}
 </header>
 {% set resume = cv | tr("profil", lang) %}{% if resume %}<section>
 <h2>{{ t.profil }}</h2>

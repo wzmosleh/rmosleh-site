@@ -9,7 +9,7 @@ permalink: "{{ '' | adresse(lang) }}"
 <p class="intro">{{ profil | tr("intro", lang) }}</p>
 <p class="actions"><a class="bouton" href="{{ 'cv/' | adresse(lang) }}">{{ t.voir_cv }}</a> <a href="{{ 'a-propos/' | adresse(lang) }}">{{ t.voir_apropos }}</a></p>
 </div>
-{% if profil.photo %}<img src="{{ profil.photo }}" alt="{{ profil.nom }}" loading="eager" sizes="10rem">{% endif %}
+{% if profil.photo %}<img src="{{ profil.photo }}" alt="{{ profil.nom }}" loading="eager" sizes="7.5rem" draggable="false" eleventy:widths="320">{% endif %}
 </section>
 {% if contenu.realisations.length %}
 <section class="rubrique">
