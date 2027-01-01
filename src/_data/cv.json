@@ -207,16 +207,18 @@
   ],
   "certificats": [
     {
-      "annee": "",
-      "titre": "Intelligence artificielle",
-      "titre_en": "Artificial intelligence",
-      "detail": "Samsung"
-    },
-    {
-      "annee": "",
+      "annee": "2026",
       "titre": "Machine learning et deep learning",
       "titre_en": "Machine learning and deep learning",
-      "detail": "Samsung"
+      "detail": "Certification Samsung",
+      "detail_en": "Samsung certification"
+    },
+    {
+      "annee": "2024",
+      "titre": "Intelligence artificielle",
+      "titre_en": "Artificial intelligence",
+      "detail": "Certification Samsung",
+      "detail_en": "Samsung certification"
     }
   ],
   "publications": []

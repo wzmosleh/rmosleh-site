@@ -270,6 +270,7 @@ collections:
               - { name: titre, label: Titre, widget: string }
               - { name: titre_en, label: Titre (anglais), widget: string, required: false }
               - { name: detail, label: Organisme ou précision, widget: string, required: false }
+              - { name: detail_en, label: Organisme ou précision (anglais), widget: string, required: false }
           - name: publications
             label: Publications et communications
             label_singular: Publication

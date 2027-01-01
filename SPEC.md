@@ -116,7 +116,7 @@ Exemple : « Contrôle écrit d'algorithmique, DUT RC S1 et DUT SDIA S1, mercred
   - Conception et bases de données ;
   - Analyse informatique (Merise) ;
   - algorithmique, langage C, programmation orientée objet en Java, Python.
-- Certificats Samsung : intelligence artificielle ; machine learning et deep learning.
+- Certifications Samsung : intelligence artificielle (2024) ; machine learning et deep learning (2026).
 - Également enseigné : Machine Learning et Deep Learning.
 - Compétences :
   - algorithmique, C, C++, Java, JavaScript, Python, PHP, HTML et CSS ;
