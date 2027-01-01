@@ -5,17 +5,7 @@
   "profil_en": "Computer science teacher since 2012, first in secondary schools, then with BTS and DUT students. Teaches algorithms, programming, databases and computer architecture; has also taught machine learning and deep learning. Master’s degree in instructional design and multimedia. Builds management applications for teachers and schools.",
   "experience": [
     {
-      "de": "2019",
-      "a": "",
-      "poste_fr": "Enseignant d’informatique en BTS SRI",
-      "poste_en": "Computer science teacher, BTS SRI programme",
-      "etablissement_fr": "Lycée Lissane Eddine Ben Al Khatib, Laâyoune",
-      "etablissement_en": "Lycée Lissane Eddine Ben Al Khatib, Laâyoune",
-      "description_fr": "Programmation : langage C, développement et applications informatiques.\nConception et architecture : bases de données, analyse informatique (Merise), architecture des ordinateurs.\nGrade : professeur de l’enseignement secondaire qualifiant, 1er grade depuis octobre 2025.",
-      "description_en": "Programming: C language, software development and applications.\nDesign and architecture: databases, systems analysis (Merise), computer architecture.\nRank: upper secondary school teacher, first grade since October 2025."
-    },
-    {
-      "de": "",
+      "de": "2026",
       "a": "",
       "poste_fr": "Professeur vacataire en DUT",
       "poste_en": "Part-time lecturer, DUT programmes",
@@ -25,12 +15,32 @@
       "description_en": "Algorithms and C programming.\nProgrammes: Networks and Cybersecurity, Data Science and Artificial Intelligence."
     },
     {
+      "de": "2019",
+      "a": "",
+      "poste_fr": "Enseignant d’informatique en BTS SRI",
+      "poste_en": "Computer science teacher, BTS SRI programme",
+      "etablissement_fr": "Centre de BTS, Lycée Lissane Eddine Ben Al Khatib, Laâyoune",
+      "etablissement_en": "BTS centre, Lycée Lissane Eddine Ben Al Khatib, Laâyoune",
+      "description_fr": "Programmation : langage C, développement et applications informatiques.\nConception et architecture : bases de données, analyse informatique (Merise), architecture des ordinateurs.\nGrade : professeur de l’enseignement secondaire qualifiant, 1er grade depuis octobre 2025.",
+      "description_en": "Programming: C language, software development and applications.\nDesign and architecture: databases, systems analysis (Merise), computer architecture.\nRank: upper secondary school teacher, first grade since October 2025."
+    },
+    {
+      "de": "2016",
+      "a": "",
+      "poste_fr": "Enseignant d’informatique",
+      "poste_en": "Computer science teacher",
+      "etablissement_fr": "Complexe scolaire Al Amine",
+      "etablissement_en": "Complexe scolaire Al Amine (school group)",
+      "description_fr": "",
+      "description_en": ""
+    },
+    {
       "de": "2012",
       "a": "2019",
       "poste_fr": "Enseignant d’informatique",
       "poste_en": "Computer science teacher",
-      "etablissement_fr": "Collège et lycée",
-      "etablissement_en": "Lower and upper secondary schools",
+      "etablissement_fr": "Collège Al Maghrib Al Arabi",
+      "etablissement_en": "Collège Al Maghrib Al Arabi",
       "description_fr": "",
       "description_en": ""
     }
@@ -180,14 +190,14 @@
     {
       "langue_fr": "Français",
       "langue_en": "French",
-      "niveau_fr": "",
-      "niveau_en": ""
+      "niveau_fr": "bon niveau, oral et écrit",
+      "niveau_en": "good level, spoken and written"
     },
     {
       "langue_fr": "Anglais",
       "langue_en": "English",
-      "niveau_fr": "",
-      "niveau_en": ""
+      "niveau_fr": "bon niveau, oral et écrit",
+      "niveau_en": "good level, spoken and written"
     }
   ],
   "certificats": [],

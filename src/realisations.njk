@@ -6,5 +6,5 @@ permalink: "{{ chemin | adresse(lang) }}"
 ---
 <h1>{{ titre }}</h1>
 <ul class="liste">
-{% for r in contenu.realisations %}<li><h2>{% if r.detail %}<a href="{{ ('realisations/' + r.fiche + '/') | adresse(lang) }}">{{ r | tr("nom", lang) }}</a>{% else %}{{ r | tr("nom", lang) }}{% endif %}</h2><p>{{ r | tr("courte", lang) }}</p></li>
+{% for r in contenu.realisations %}<li><h2>{% if r.detail %}<a href="{{ ('realisations/' + r.fiche + '/') | adresse(lang) }}">{{ r | tr("nom", lang) }}</a>{% else %}{{ r | tr("nom", lang) }}{% endif %}</h2><p>{{ r | tr("courte", lang) }}</p>{% if r.technologies %}<p class="meta">{{ r.technologies }}</p>{% endif %}</li>
 {% endfor %}</ul>

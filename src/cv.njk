@@ -52,7 +52,8 @@ eleventyComputed:
 <h2>{{ t.titres.realisations }}</h2>
 {% for r in contenu.realisations %}<article class="cv-ligne">
 <h3>{{ r | tr("nom", lang) }}</h3>
-<p class="lieu">{{ r | tr("courte", lang) }}</p>
+{% if r.technologies %}<p class="date techno">{{ r.technologies }}</p>
+{% endif %}<p class="lieu">{{ r | tr("courte", lang) }}</p>
 </article>
 {% endfor %}</section>{% endif %}
 {% for bloc in [{ titre: t.publications, liste: cv.publications }, { titre: t.certificats, liste: cv.certificats }] %}{% if bloc.liste and bloc.liste.length %}<section>

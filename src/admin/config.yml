@@ -139,6 +139,7 @@ collections:
       - { name: courte_en, label: Description courte (anglais), widget: text, required: false }
       - { name: longue_fr, label: Description longue (français), widget: markdown, required: false }
       - { name: longue_en, label: Description longue (anglais), widget: markdown, required: false }
+      - { name: technologies, label: Technologies, widget: string, required: false, hint: "Exemple : Python, NoSQL" }
       - { name: captures, label: Captures d'écran, widget: image, multiple: true, required: false, hint: "Sans aucun nom ni photo d'étudiant." }
       - { name: play_store, label: Lien Play Store, widget: string, required: false }
       - { name: site, label: Lien du site, widget: string, required: false }
@@ -164,7 +165,7 @@ collections:
         options:
           - { label: EST Laâyoune, value: est }
           - { label: Lycée Lissane Eddine Ben Al Khatib (BTS), value: lissane }
-          - { label: Collège Al Amine, value: alamine }
+          - { label: Complexe scolaire Al Amine, value: alamine }
           - { label: Autre, value: autre }
       - { name: etablissement_autre, label: "Nom de l'établissement (si « Autre »)", widget: string, required: false }
       - { name: nom, label: Nom de la classe, widget: string, hint: "Exemple : DUT RC S1" }

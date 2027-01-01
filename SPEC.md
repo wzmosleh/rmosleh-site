@@ -102,10 +102,11 @@ Exemple : « Contrôle écrit d'algorithmique, DUT RC S1 et DUT SDIA S1, mercred
   - 2021 : licence en informatique, Université Privée de Marrakech ;
   - 2023 : master Ingénierie pédagogique et multimédia, ENS Tétouan.
 - Expérience :
-  - enseignant d'informatique au collège et au lycée de 2012 à 2019 ;
+  - enseignant d'informatique au collège Al Maghrib Al Arabi de 2012 à 2019 ;
+  - enseignant d'informatique au complexe scolaire Al Amine depuis 2016 ;
   - enseignant en BTS SRI depuis 2019, au Lycée Lissane Eddine Ben Al Khatib, Laâyoune ;
   - professeur de l'enseignement secondaire qualifiant (1er grade depuis octobre 2025) ;
-  - professeur vacataire à l'EST Laâyoune, en DUT Réseaux et Cybersécurité et DUT Sciences des Données et Intelligence Artificielle (algorithmique, langage C).
+  - professeur vacataire à l'EST Laâyoune depuis 2026, en DUT Réseaux et Cybersécurité et DUT Sciences des Données et Intelligence Artificielle (algorithmique, langage C).
 - Modules enseignés en BTS :
   - Développement et applications informatiques ;
   - Architecture des ordinateurs ;

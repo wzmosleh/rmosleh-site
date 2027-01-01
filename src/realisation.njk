@@ -10,6 +10,7 @@ eleventyComputed:
 {% set r = p.x %}
 <h1>{{ titre }}</h1>
 <p class="intro">{{ r | tr("courte", lang) }}</p>
+{% if r.technologies %}<p class="meta">{{ r.technologies }}</p>{% endif %}
 <div class="texte">{{ r | tr("longue", lang) | markdown | safe }}</div>
 {% if r.captures and r.captures.length %}<section class="texte"><h2>{{ t.captures }}</h2><div class="captures">{% for c in r.captures %}<img src="{{ c }}" alt="{{ t.capture }} {{ titre }} ({{ loop.index }})" sizes="14rem">{% endfor %}</div></section>{% endif %}
 {% if (r.play_store | lienWeb) or (r.site | lienWeb) or (r.code | lienWeb) or (r.confidentialite | lienWeb) %}<section class="texte"><h2>{{ t.liens }}</h2>
