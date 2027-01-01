@@ -1,16 +1,38 @@
+{%- set nomSite = profil.titre_ar if lang == "ar" else profil.titre_fr -%}
+{%- set resume = description or (profil | tr("intro", lang)) -%}
+{%- set cheminAutre = (autre if autre is defined else chemin) or "" -%}
 <!doctype html>
 <html lang="{{ lang }}" dir="{{ 'rtl' if lang == 'ar' else 'ltr' }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ titre or (profil.titre_ar if lang == 'ar' else profil.titre_fr) }}</title>
-<meta name="description" content="{{ profil.intro_ar if lang == 'ar' else profil.intro_fr }}">
-{% if noindex %}<meta name="robots" content="noindex">{% endif %}
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="/css/polices.css">
-<link rel="stylesheet" href="/css/style.css">
+<title>{% if titre %}{{ titre }} | {% endif %}{{ nomSite }}</title>
+<meta name="description" content="{{ resume }}">
+{% if noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ nomSite }}">
+<meta property="og:title" content="{{ titre or nomSite }}">
+<meta property="og:description" content="{{ resume }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+{% for police in (["noto-naskh-arabic-arabic-400", "amiri-arabic-700", "source-sans-3-latin-400"] if lang == "ar" else ["source-sans-3-latin-400", "source-serif-4-latin-600"]) %}<link rel="preload" href="/fonts/{{ police }}-normal.woff2" as="font" type="font/woff2" crossorigin>
+{% endfor %}<link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
+<a class="evitement" href="#contenu">{{ t.aller }}</a>
+<header class="entete">
+<a class="signature" href="{{ racine }}">{{ nomSite }}</a>
+<a class="langue" lang="{{ t.autre_code }}" hreflang="{{ t.autre_code }}" href="{{ '/' if lang == 'ar' else '/ar/' }}{{ cheminAutre }}">{{ t.autre_langue }}</a>
+<nav aria-label="{{ t.menu }}"><ul>
+{% for cle, nom in t.nav %}{% if cle != "articles" or contenu.articles.length %}<li><a href="{{ racine }}{{ cle }}/"{% if chemin and chemin.startsWith(cle + "/") %} aria-current="{{ 'page' if chemin == cle + '/' else 'true' }}"{% endif %}>{{ nom }}</a></li>
+{% endif %}{% endfor %}</ul></nav>
+</header>
+<main id="contenu">
 {{ content | safe }}
+</main>
+<footer class="pied">
+<p>{{ profil.nom if lang == "fr" else "رشيد مصلح" }}</p>
+<p><a href="mailto:{{ profil.courriel }}"><bdi>{{ profil.courriel }}</bdi></a></p>
+</footer>
 </body>
 </html>

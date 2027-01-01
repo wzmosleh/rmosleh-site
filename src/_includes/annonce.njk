@@ -1,0 +1,11 @@
+{% set la = a.langue or "fr" %}
+<article class="annonce" lang="{{ la }}" dir="{{ 'rtl' if la == 'ar' else 'ltr' }}">
+<p class="classe">{% if a.toutes %}{{ textes[la].toutes_classes }}{% else %}{% for n in a.noms %}<bdi>{{ n }}</bdi>{% if not loop.last %}{{ "، " if la == "ar" else ", " }}{% endif %}{% endfor %}{% endif %}</p>
+<h3>{{ a.titre }}</h3>
+{% if a.jour %}<p class="quand"><time datetime="{{ a.jour }}{{ 'T' + a.heure if a.heure }}">{{ a.jour | dateLongue(la, true) }}{% if a.heure %}{{ "، " if la == "ar" else ", " }}{{ a.heure | heure(la) }}{% endif %}</time>{% if a.lieu %}{{ "، " if la == "ar" else ", " }}<bdi>{{ a.lieu }}</bdi>{% endif %}</p>{% elif a.lieu %}<p class="quand">{{ a.lieu }}</p>{% endif %}
+{% if a.texte %}<div class="corps">{{ a.texte | markdown | safe }}</div>{% endif %}
+{% if a.image %}<img src="{{ a.image }}" alt="{{ a.titre }}">{% endif %}
+{% set lien = a.lien | lienWeb %}{% set form = a.formulaire | lienWeb %}
+{% if a.document or lien or form %}<p class="actions">{% if a.document %}<a href="{{ a.document }}">{{ textes[la].document }}</a> {% endif %}{% if lien %}<a href="{{ lien }}">{{ textes[la].lien }}</a> {% endif %}{% if form and not archive %}<a href="{{ form }}">{{ textes[la].formulaire }}</a>{% endif %}</p>{% endif %}
+{% set integre = form | formulaireIntegre %}{% if integre and not archive %}<iframe class="formulaire" src="{{ integre }}" title="{{ a.titre }}" loading="lazy"></iframe>{% endif %}
+</article>

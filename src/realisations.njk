@@ -1,0 +1,10 @@
+---
+pagination: { data: langues, size: 1, alias: lang }
+cle: realisations
+chemin: realisations/
+permalink: "{{ '/ar/' if lang == 'ar' else '/' }}{{ chemin }}"
+---
+<h1>{{ titre }}</h1>
+<ul class="liste">
+{% for r in contenu.realisations %}<li><h2><a href="{{ racine }}realisations/{{ r.fiche }}/"><bdi>{{ r.nom }}</bdi></a></h2><p>{{ r | tr("courte", lang) }}</p></li>
+{% endfor %}</ul>

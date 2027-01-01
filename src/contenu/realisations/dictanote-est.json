@@ -1,0 +1,13 @@
+{
+  "nom": "Dictanote EST",
+  "ordre": 1,
+  "courte_fr": "Application Android pour faire l’appel et saisir les notes à la voix.",
+  "courte_ar": "تطبيق أندرويد للمناداة ومسك النقط بالصوت.",
+  "longue_fr": "Dictanote EST aide un enseignant à faire l’appel et à tenir ses notes, à la voix ou à la main.\n\n- L’appel : l’enseignant dit « présent », « absent » ou « en retard », ou bien seulement les numéros des absents.\n- Les absences : l’application compte les heures d’absence à partir des séances enregistrées.\n- Les notes : elle calcule la note de contrôle continu à partir du contrôle écrit et des éléments choisis par l’enseignant.\n- Le PV : elle remplit les colonnes de notes du fichier Excel envoyé par l’administration, sans toucher au reste.\n\n## Données\n\nLes données restent sur le téléphone de l’enseignant. L’application n’a pas de serveur et ne demande pas de compte. La reconnaissance vocale est celle du téléphone ; si la langue n’y est pas installée, le son peut être traité par Google. La politique de confidentialité donne le détail.",
+  "longue_ar": "يساعد Dictanote EST الأستاذ على المناداة ومسك النقط، بالصوت أو باليد.\n\n- المناداة: يقول الأستاذ «حاضر» أو «غائب» أو «متأخر»، أو يكتفي بأرقام الغائبين.\n- الغياب: يحسب التطبيق ساعات الغياب من الحصص المسجلة.\n- النقط: يحسب نقطة المراقبة المستمرة من الفرض الكتابي ومن العناصر التي يختارها الأستاذ.\n- المحضر: يملأ أعمدة النقط في ملف Excel الذي ترسله الإدارة، ولا يغير شيئا آخر.\n\n## المعطيات\n\nتبقى المعطيات في هاتف الأستاذ. ليس للتطبيق خادم ولا يطلب حسابا. التعرف على الصوت هو خدمة الهاتف نفسه، وإذا لم تكن اللغة محملة فيه فقد تعالج Google الصوت. التفاصيل في سياسة الخصوصية.",
+  "captures": [],
+  "play_store": "",
+  "site": "",
+  "code": "",
+  "confidentialite": "https://wzmosleh.github.io/dictanote-est/privacy.html"
+}

@@ -1,0 +1,45 @@
+{
+  "experience": [
+    {
+      "de": "2019", "a": "",
+      "poste_fr": "Enseignant d’informatique en BTS SRI", "poste_ar": "أستاذ المعلوميات بسلك التقني العالي، شعبة SRI",
+      "etablissement_fr": "Lycée Lissane Eddine Ben Al Khatib, Laâyoune", "etablissement_ar": "ثانوية لسان الدين بن الخطيب، العيون",
+      "description_fr": "Développement et applications informatiques, architecture des ordinateurs, conception et bases de données, analyse informatique (Merise), langage C. Professeur de l’enseignement secondaire qualifiant, 1er grade depuis octobre 2025.",
+      "description_ar": "التطوير والتطبيقات المعلوماتية، هندسة الحواسيب، التصميم وقواعد البيانات، التحليل المعلوماتي (Merise)، لغة C. أستاذ التعليم الثانوي التأهيلي، الدرجة الأولى منذ أكتوبر 2025."
+    },
+    {
+      "de": "", "a": "",
+      "poste_fr": "Professeur vacataire en DUT", "poste_ar": "أستاذ عرضي بسلك الدبلوم الجامعي للتكنولوجيا",
+      "etablissement_fr": "École Supérieure de Technologie de Laâyoune", "etablissement_ar": "المدرسة العليا للتكنولوجيا بالعيون",
+      "description_fr": "Algorithmique et langage C, en DUT Réseaux et Cybersécurité et en DUT Sciences des Données et Intelligence Artificielle.",
+      "description_ar": "الخوارزميات ولغة C، في شعبة الشبكات والأمن السيبراني وشعبة علوم البيانات والذكاء الاصطناعي."
+    },
+    {
+      "de": "2012", "a": "2019",
+      "poste_fr": "Enseignant d’informatique", "poste_ar": "أستاذ المعلوميات",
+      "etablissement_fr": "Collège et lycée", "etablissement_ar": "التعليم الإعدادي والتأهيلي",
+      "description_fr": "", "description_ar": ""
+    }
+  ],
+  "formation": [
+    { "annee": "2023", "diplome_fr": "Master Ingénierie pédagogique multimédia", "diplome_ar": "ماستر الهندسة البيداغوجية متعددة الوسائط", "etablissement_fr": "École Normale Supérieure", "etablissement_ar": "المدرسة العليا للأساتذة", "ville_fr": "Tétouan", "ville_ar": "تطوان", "mention_fr": "", "mention_ar": "" },
+    { "annee": "2021", "diplome_fr": "Licence en informatique", "diplome_ar": "الإجازة في المعلوميات", "etablissement_fr": "Université Privée de Marrakech", "etablissement_ar": "الجامعة الخاصة بمراكش", "ville_fr": "", "ville_ar": "", "mention_fr": "", "mention_ar": "" },
+    { "annee": "2012", "diplome_fr": "Certificat du Centre pédagogique régional (CPR)", "diplome_ar": "شهادة المركز التربوي الجهوي", "etablissement_fr": "", "etablissement_ar": "", "ville_fr": "Settat", "ville_ar": "سطات", "mention_fr": "", "mention_ar": "" },
+    { "annee": "2011", "diplome_fr": "BTS Génie informatique", "diplome_ar": "شهادة التقني العالي في الهندسة المعلوماتية", "etablissement_fr": "", "etablissement_ar": "", "ville_fr": "", "ville_ar": "", "mention_fr": "", "mention_ar": "" },
+    { "annee": "2009", "diplome_fr": "Baccalauréat Sciences physiques", "diplome_ar": "البكالوريا، شعبة العلوم الفيزيائية", "etablissement_fr": "", "etablissement_ar": "", "ville_fr": "", "ville_ar": "", "mention_fr": "Bien", "mention_ar": "حسن" }
+  ],
+  "competences": [
+    { "groupe_fr": "Programmation", "groupe_ar": "البرمجة", "elements_fr": ["Algorithmique", "C", "C++", "Java", "JavaScript", "Python", "PHP", "HTML", "CSS"], "elements_ar": ["الخوارزميات", "C", "C++", "Java", "JavaScript", "Python", "PHP", "HTML", "CSS"] },
+    { "groupe_fr": "Bases de données", "groupe_ar": "قواعد البيانات", "elements_fr": ["MySQL", "Oracle", "PL/SQL", "MongoDB", "NoSQL"], "elements_ar": [] },
+    { "groupe_fr": "Modélisation", "groupe_ar": "النمذجة", "elements_fr": ["Merise", "UML"], "elements_ar": [] },
+    { "groupe_fr": "Intelligence artificielle", "groupe_ar": "الذكاء الاصطناعي", "elements_fr": ["Machine learning", "Deep learning"], "elements_ar": ["التعلم الآلي", "التعلم العميق"] },
+    { "groupe_fr": "Réseaux et systèmes", "groupe_ar": "الشبكات والأنظمة", "elements_fr": ["Réseaux", "Télécommunications", "Linux"], "elements_ar": ["الشبكات", "الاتصالات", "Linux"] }
+  ],
+  "langues": [
+    { "langue_fr": "Arabe", "langue_ar": "العربية", "niveau_fr": "", "niveau_ar": "" },
+    { "langue_fr": "Français", "langue_ar": "الفرنسية", "niveau_fr": "", "niveau_ar": "" },
+    { "langue_fr": "Anglais", "langue_ar": "الإنجليزية", "niveau_fr": "", "niveau_ar": "" }
+  ],
+  "certificats": [],
+  "publications": []
+}

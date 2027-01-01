@@ -1,0 +1,8 @@
+---
+pagination: { data: langues, size: 1, alias: lang }
+cle: a-propos
+chemin: a-propos/
+permalink: "{{ '/ar/' if lang == 'ar' else '/' }}{{ chemin }}"
+---
+<h1>{{ titre }}</h1>
+<div class="texte">{{ apropos | tr("texte", lang) | markdown | safe }}</div>

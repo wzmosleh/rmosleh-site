@@ -6,9 +6,173 @@ backend:
 media_folder: src/images
 public_folder: /images
 
+slug:
+  clean_accents: true
+
+# Rappel affiché dans les formulaires : le dépôt est public, rien de privé ne doit y être écrit.
 collections:
+  - name: annonces
+    label: Annonces
+    label_singular: Annonce
+    description: "Ne jamais écrire de nom, de CNE, de note ni d'absence d'étudiant. Pas de lien WhatsApp."
+    folder: src/contenu/annonces
+    extension: json
+    format: json
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    identifier_field: titre
+    summary: "{{titre}}"
+    fields:
+      - { name: titre, label: Titre, widget: string, hint: "Exemple : Contrôle écrit d'algorithmique" }
+      - name: langue
+        label: Langue
+        widget: select
+        default: fr
+        options: [{ label: Français, value: fr }, { label: العربية, value: ar }]
+      - { name: toutes, label: Toutes mes classes, widget: boolean, default: false, required: false }
+      - name: classes
+        label: Classes visées
+        widget: relation
+        collection: classes
+        multiple: true
+        required: false
+        value_field: "{{slug}}"
+        search_fields: [nom]
+        display_fields: ["{{nom}} ({{annee}})"]
+      - { name: texte, label: Texte court, widget: text, required: false }
+      - { name: evenement, label: Date et heure de l'événement, widget: datetime, format: "YYYY-MM-DDTHH:mm", required: false }
+      - { name: lieu, label: Lieu, widget: string, required: false }
+      - name: expiration
+        label: Date d'expiration
+        widget: datetime
+        format: "YYYY-MM-DD"
+        time_format: false
+        required: false
+        hint: "Ce jour-là, l'annonce passe dans les archives. Vide : le lendemain de l'événement. Sans événement ni expiration, l'annonce reste affichée."
+      - { name: image, label: Image, widget: image, required: false }
+      - { name: document, label: Pièce jointe (PDF), widget: file, accept: ".pdf", required: false, media_folder: /src/documents, public_folder: /documents, hint: "Jamais de liste d'étudiants ni de notes." }
+      - { name: lien, label: Lien Drive ou OneDrive, widget: string, required: false, pattern: ["^https://", "Le lien doit commencer par https://"] }
+      - { name: formulaire, label: Formulaire Google ou Microsoft, widget: string, required: false, pattern: ["^https://", "Le lien doit commencer par https://"], hint: "Lien long du formulaire (docs.google.com/forms ou forms.office.com) pour l'intégrer à la page." }
+
+  - name: ressources
+    label: Ressources de cours
+    label_singular: Ressource
+    folder: src/contenu/ressources
+    extension: json
+    format: json
+    create: true
+    slug: "{{slug}}"
+    identifier_field: titre
+    summary: "{{titre}}"
+    fields:
+      - { name: titre, label: Titre, widget: string }
+      - name: classes
+        label: Classes
+        widget: relation
+        collection: classes
+        multiple: true
+        value_field: "{{slug}}"
+        search_fields: [nom]
+        display_fields: ["{{nom}} ({{annee}})"]
+      - { name: module, label: Module, widget: string }
+      - name: type
+        label: Type
+        widget: select
+        default: cours
+        options:
+          - { label: Cours, value: cours }
+          - { label: Travaux dirigés, value: td }
+          - { label: Travaux pratiques, value: tp }
+          - { label: Série d'exercices, value: serie }
+          - { label: Correction, value: correction }
+          - { label: Autre, value: autre }
+      - { name: lien, label: Lien Drive ou OneDrive, widget: string, pattern: ["^https://", "Le lien doit commencer par https://"], hint: "Partage réglé sur : toute personne disposant du lien peut consulter." }
+
+  - name: articles
+    label: Articles
+    label_singular: Article
+    folder: src/contenu/articles
+    extension: json
+    format: json
+    create: true
+    slug: "{{slug}}"
+    identifier_field: titre
+    summary: "{{titre}}"
+    fields:
+      - { name: titre, label: Titre, widget: string }
+      - name: langue
+        label: Langue
+        widget: select
+        default: fr
+        options: [{ label: Français, value: fr }, { label: العربية, value: ar }]
+      - name: categorie
+        label: Catégorie
+        widget: select
+        default: pedagogie
+        options:
+          - { label: Recherche, value: recherche }
+          - { label: Pédagogie, value: pedagogie }
+          - { label: Réalisations, value: realisations }
+          - { label: Tutoriels, value: tutoriels }
+      - { name: date, label: Date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
+      - { name: brouillon, label: Brouillon (pas affiché sur le site), widget: boolean, default: true, required: false }
+      - { name: resume, label: Résumé, widget: text }
+      - { name: couverture, label: Image de couverture, widget: image, required: false }
+      - { name: corps, label: Texte, widget: markdown, hint: "Vidéo : coller le lien YouTube seul sur sa ligne. Formule : $x^2$, en mode Markdown." }
+      - { name: references, label: Références, label_singular: Référence, widget: list, required: false, field: { name: reference, label: Référence, widget: string } }
+
+  - name: realisations
+    label: Réalisations
+    label_singular: Réalisation
+    folder: src/contenu/realisations
+    extension: json
+    format: json
+    create: true
+    slug: "{{slug}}"
+    identifier_field: nom
+    summary: "{{nom}}"
+    fields:
+      - { name: nom, label: Nom, widget: string }
+      - { name: ordre, label: Ordre d'affichage, widget: number, default: 10, required: false }
+      - { name: courte_fr, label: Description courte (français), widget: text }
+      - { name: courte_ar, label: Description courte (arabe), widget: text, required: false }
+      - { name: longue_fr, label: Description longue (français), widget: markdown }
+      - { name: longue_ar, label: Description longue (arabe), widget: markdown, required: false }
+      - { name: captures, label: Captures d'écran, widget: image, multiple: true, required: false, hint: "Sans aucun nom ni photo d'étudiant." }
+      - { name: play_store, label: Lien Play Store, widget: string, required: false }
+      - { name: site, label: Lien du site, widget: string, required: false }
+      - { name: code, label: Lien du code source, widget: string, required: false }
+      - { name: confidentialite, label: Lien de la politique de confidentialité, widget: string, required: false }
+
+  - name: classes
+    label: Classes
+    label_singular: Classe
+    description: "Chaque année : désactiver l'ancienne classe et en ajouter une nouvelle avec le même nom. Le lien et le QR code ne changent pas."
+    folder: src/contenu/classes
+    extension: json
+    format: json
+    create: true
+    slug: "{{nom}}-{{annee}}"
+    identifier_field: nom
+    summary: "{{nom}} ({{annee}})"
+    fields:
+      - name: etablissement
+        label: Établissement
+        widget: select
+        default: est
+        options:
+          - { label: EST Laâyoune, value: est }
+          - { label: Lycée Lissane Eddine Ben Al Khatib (BTS), value: lissane }
+          - { label: Collège Al Amine, value: alamine }
+          - { label: Autre, value: autre }
+      - { name: etablissement_autre, label: "Nom de l'établissement (si « Autre »)", widget: string, required: false }
+      - { name: nom, label: Nom de la classe, widget: string, hint: "Exemple : DUT RC S1" }
+      - { name: modules, label: Modules ou matières, label_singular: Module, widget: list, required: false, field: { name: module, label: Module, widget: string } }
+      - { name: annee, label: Année universitaire, widget: string, pattern: ["^20[0-9]{2}-20[0-9]{2}$", "Exemple : 2026-2027"] }
+      - { name: active, label: Active, widget: boolean, default: true, required: false }
+
   - name: reglages
-    label: Réglages
+    label: Profil, CV et textes
     files:
       - name: profil
         label: Profil
@@ -22,14 +186,92 @@ collections:
           - { name: intro_ar, label: Présentation (arabe), widget: text }
           - { name: photo, label: Photo, widget: image, required: false }
           - { name: courriel, label: Courriel, widget: string }
-          - { name: telephone, label: Téléphone, widget: string, required: false }
-          - { name: afficher_telephone, label: Afficher le téléphone sur le site, widget: boolean, default: false, required: false }
-          - { name: linkedin, label: LinkedIn, widget: string, required: false }
-          - { name: github, label: GitHub, widget: string, required: false }
+          - { name: telephone, label: Téléphone (public), widget: string, required: false, hint: "Un numéro écrit ici est visible par tout le monde, sur le site et dans le PDF. Laisser vide pour ne pas le publier." }
+          - { name: linkedin, label: Lien LinkedIn, widget: string, required: false, pattern: ["^https://", "Coller l'adresse complète du profil, qui commence par https://"] }
+          - { name: github, label: Lien GitHub, widget: string, required: false, pattern: ["^https://", "L'adresse doit commencer par https://"] }
           - name: liens
             label: Autres liens
+            label_singular: Lien
             widget: list
             required: false
             fields:
               - { name: nom, label: Nom du lien, widget: string }
-              - { name: adresse, label: Adresse, widget: string }
+              - { name: adresse, label: Adresse, widget: string, pattern: ["^https://", "L'adresse doit commencer par https://"] }
+      - name: cv
+        label: CV
+        file: src/_data/cv.json
+        format: json
+        fields:
+          - name: experience
+            label: Expérience
+            label_singular: Expérience
+            widget: list
+            summary: "{{de}} {{poste_fr}}"
+            fields:
+              - { name: de, label: De (année), widget: string, required: false }
+              - { name: a, label: À (année), widget: string, required: false, hint: "Vide : en cours" }
+              - { name: poste_fr, label: Poste (français), widget: string }
+              - { name: poste_ar, label: Poste (arabe), widget: string, required: false }
+              - { name: etablissement_fr, label: Établissement (français), widget: string, required: false }
+              - { name: etablissement_ar, label: Établissement (arabe), widget: string, required: false }
+              - { name: description_fr, label: Description (français), widget: text, required: false }
+              - { name: description_ar, label: Description (arabe), widget: text, required: false }
+          - name: formation
+            label: Formation
+            label_singular: Diplôme
+            widget: list
+            summary: "{{annee}} {{diplome_fr}}"
+            fields:
+              - { name: annee, label: Année, widget: string }
+              - { name: diplome_fr, label: Diplôme (français), widget: string }
+              - { name: diplome_ar, label: Diplôme (arabe), widget: string, required: false }
+              - { name: etablissement_fr, label: Établissement (français), widget: string, required: false }
+              - { name: etablissement_ar, label: Établissement (arabe), widget: string, required: false }
+              - { name: ville_fr, label: Ville (français), widget: string, required: false }
+              - { name: ville_ar, label: Ville (arabe), widget: string, required: false }
+              - { name: mention_fr, label: Mention (français), widget: string, required: false }
+              - { name: mention_ar, label: Mention (arabe), widget: string, required: false }
+          - name: competences
+            label: Compétences
+            label_singular: Groupe
+            widget: list
+            summary: "{{groupe_fr}}"
+            fields:
+              - { name: groupe_fr, label: Groupe (français), widget: string }
+              - { name: groupe_ar, label: Groupe (arabe), widget: string, required: false }
+              - { name: elements_fr, label: Éléments (français), widget: list, field: { name: element, label: Élément, widget: string } }
+              - { name: elements_ar, label: "Éléments (arabe, si différents)", widget: list, required: false, field: { name: element, label: Élément, widget: string } }
+          - name: langues
+            label: Langues
+            label_singular: Langue
+            widget: list
+            summary: "{{langue_fr}}"
+            fields:
+              - { name: langue_fr, label: Langue (français), widget: string }
+              - { name: langue_ar, label: Langue (arabe), widget: string, required: false }
+              - { name: niveau_fr, label: Niveau (français), widget: string, required: false }
+              - { name: niveau_ar, label: Niveau (arabe), widget: string, required: false }
+          - name: certificats
+            label: Certificats et formations courtes
+            label_singular: Certificat
+            widget: list
+            required: false
+            summary: "{{annee}} {{titre}}"
+            fields: &ligne
+              - { name: annee, label: Année, widget: string }
+              - { name: titre, label: Titre, widget: string }
+              - { name: detail, label: Organisme ou précision, widget: string, required: false }
+          - name: publications
+            label: Publications et communications
+            label_singular: Publication
+            widget: list
+            required: false
+            summary: "{{annee}} {{titre}}"
+            fields: *ligne
+      - name: apropos
+        label: Page À propos
+        file: src/_data/apropos.json
+        format: json
+        fields:
+          - { name: texte_fr, label: Texte (français), widget: markdown }
+          - { name: texte_ar, label: Texte (arabe), widget: markdown }

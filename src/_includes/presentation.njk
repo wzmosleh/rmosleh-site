@@ -1,7 +1,0 @@
-<section class="presentation{% if profil.photo %} avec-photo{% endif %}">
-<div>
-<h1>{{ "رشيد مصلح" if lang == "ar" else profil.nom }}</h1>
-<p class="intro">{{ profil.intro_ar if lang == "ar" else profil.intro_fr }}</p>
-</div>
-{% if profil.photo %}<img src="{{ profil.photo }}" alt="{{ profil.nom }}" width="240" height="300">{% endif %}
-</section>

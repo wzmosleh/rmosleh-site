@@ -1,0 +1,7 @@
+<ul class="liste">
+{% for a in liste %}<li>
+<h3><a href="{{ a.url }}"{% if a.langue != lang %} hreflang="{{ a.langue }}" lang="{{ a.langue }}"{% endif %}><bdi>{{ a.titre }}</bdi></a></h3>
+<p class="meta">{{ a.date | dateLongue(lang) }}, {{ t.categories[a.categorie] or a.categorie }}{% if a.langue != lang %}, {{ "en arabe" if a.langue == "ar" else "بالفرنسية" }}{% endif %}</p>
+{% if a.resume %}<p{% if a.langue != lang %} lang="{{ a.langue }}"{% endif %}><bdi>{{ a.resume }}</bdi></p>{% endif %}
+</li>
+{% endfor %}</ul>

@@ -1,0 +1,18 @@
+---
+pagination: { data: contenu.pagesRealisations, size: 1, alias: p }
+permalink: "{{ '/ar/' if p.lang == 'ar' else '/' }}realisations/{{ p.x.fiche }}/"
+eleventyComputed:
+  lang: "{{ p.lang }}"
+  chemin: "realisations/{{ p.x.fiche }}/"
+  titre: "{{ p.x.nom | safe }}"
+  description: "{{ p.x | tr('courte', p.lang) | safe }}"
+---
+{% set r = p.x %}
+<h1><bdi>{{ r.nom }}</bdi></h1>
+<p class="intro">{{ r | tr("courte", lang) }}</p>
+<div class="texte">{{ r | tr("longue", lang) | markdown | safe }}</div>
+{% if r.captures and r.captures.length %}<section class="texte"><h2>{{ t.captures }}</h2><div class="captures">{% for c in r.captures %}<img src="{{ c }}" alt="{{ t.capture }} {{ r.nom }} ({{ loop.index }})" sizes="14rem">{% endfor %}</div></section>{% endif %}
+<section class="texte"><h2>{{ t.liens }}</h2>
+<ul class="simple">
+{% for cle in ["play_store", "site", "code", "confidentialite"] %}{% set l = r[cle] | lienWeb %}{% if l %}<li><a href="{{ l }}">{{ t[cle] }}</a></li>
+{% endif %}{% endfor %}</ul></section>

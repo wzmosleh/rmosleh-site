@@ -3,15 +3,19 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "eleventy",
+    "build": "eleventy && node scripts/cv-pdf.mjs",
     "start": "eleventy --serve"
   },
   "dependencies": {
     "@11ty/eleventy": "3.2.0",
+    "@11ty/eleventy-img": "7.1.1",
     "@fontsource/amiri": "6.0.2",
     "@fontsource/noto-naskh-arabic": "6.0.1",
     "@fontsource/source-sans-3": "6.0.2",
     "@fontsource/source-serif-4": "6.0.3",
-    "@sveltia/cms": "5.29.0"
+    "@sveltia/cms": "5.29.0",
+    "@vscode/markdown-it-katex": "1.1.2",
+    "markdown-it": "15.3.0",
+    "qrcode": "1.5.4"
   }
 }

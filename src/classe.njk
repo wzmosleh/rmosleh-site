@@ -1,0 +1,28 @@
+---
+pagination: { data: contenu.pagesClasses, size: 1, alias: p }
+permalink: "{{ '/ar/' if p.lang == 'ar' else '/' }}etudiants/{{ p.x.adresse }}/"
+eleventyComputed:
+  lang: "{{ p.lang }}"
+  chemin: "etudiants/{{ p.x.adresse }}/"
+  titre: "{{ p.x.nom | safe }}"
+  description: "{% set a = p.x.annonces[0] %}{% if a %}{{ a.titre | safe }}{% if a.jour %}, {{ a.jour | dateLongue(a.langue or 'fr', true) }}{% endif %}{% if a.heure %}, {{ a.heure | heure(a.langue) }}{% endif %}{% if a.lieu %}, {{ a.lieu | safe }}{% endif %}{% else %}{{ textes[p.lang].titres.etudiants }}, {{ p.x.nom }}{% endif %}"
+---
+{% set c = p.x %}
+<p class="sur-titre"><a href="{{ racine }}etudiants/">{{ t.retour_etudiants }}</a></p>
+<h1><bdi>{{ c.nom }}</bdi></h1>
+<p class="meta">{{ (c.etablissement_autre or t.etablissements.autre) if c.etablissement == "autre" else t.etablissements[c.etablissement] }}, <bdi>{{ c.annee }}</bdi></p>
+<section class="rubrique">
+<h2>{{ t.annonces }}</h2>
+<div>{% for a in c.annonces %}{% include "annonce.njk" %}{% else %}<p>{{ t.aucune_annonce }}</p>{% endfor %}</div>
+</section>
+<section class="rubrique">
+<h2>{{ t.ressources }}</h2>
+<div>{% for m in c.ressources | par("module") %}
+{% if m.nom %}<h3 class="etablissement"><bdi>{{ m.nom }}</bdi></h3>{% endif %}
+<ul class="liste serree">{% for r in m.elements %}{% set l = r.lien | lienWeb %}{% if l %}<li><a href="{{ l }}"><bdi>{{ r.titre }}</bdi></a> <span class="meta">{{ t.types[r.type] or r.type }}</span></li>{% endif %}{% endfor %}</ul>
+{% else %}<p>{{ t.aucune_ressource }}</p>{% endfor %}</div>
+</section>
+<details class="partage"><summary>{{ t.qr }}</summary>
+<p><bdi>{{ site.url }}{{ page.url }}</bdi></p>
+<div class="qr" role="img" aria-label="QR code">{{ (site.url + page.url) | qr | safe }}</div>
+</details>

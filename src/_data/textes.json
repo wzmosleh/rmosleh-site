@@ -1,4 +1,40 @@
 {
-  "fr": { "langue_autre": "العربية", "code_autre": "ar", "courriel": "Courriel", "contact": "Contact" },
-  "ar": { "langue_autre": "Français", "code_autre": "fr", "courriel": "البريد الإلكتروني", "contact": "للتواصل" }
+  "fr": {
+    "autre_langue": "العربية", "autre_code": "ar", "aller": "Aller au contenu", "menu": "Menu principal",
+    "titres": { "a-propos": "À propos", "cv": "Curriculum vitæ", "enseignement": "Enseignement", "realisations": "Réalisations", "articles": "Articles", "etudiants": "Espace étudiants", "archives": "Archives des annonces", "contact": "Contact" },
+    "nav": { "a-propos": "À propos", "cv": "CV", "enseignement": "Enseignement", "realisations": "Réalisations", "articles": "Articles", "etudiants": "Étudiants", "contact": "Contact" },
+    "voir_cv": "Consulter le CV", "voir_apropos": "En savoir plus", "derniers_articles": "Derniers articles", "tous_articles": "Tous les articles",
+    "pdf": "Télécharger le CV (PDF)", "experience": "Expérience", "formation": "Formation", "competences": "Compétences", "langues": "Langues", "certificats": "Certificats et formations courtes", "publications": "Publications et communications",
+    "depuis": "Depuis", "en_cours": "En cours", "mention": "Mention", "deux_points": " :",
+    "annee": "Année universitaire", "etudiants_intro": "Choisissez votre classe pour lire les annonces en cours et ouvrir les ressources du cours.",
+    "annonces": "Annonces", "aucune_annonce": "Aucune annonce en cours.", "ressources": "Ressources", "aucune_ressource": "Aucune ressource pour le moment.", "aucune_classe": "Aucune classe active pour le moment.",
+    "modules": "Modules", "toutes_classes": "Toutes les classes", "annonces_passees": "Annonces passées", "archives_vides": "Aucune annonce archivée.",
+    "document": "Ouvrir le document (PDF)", "lien": "Ouvrir le lien", "formulaire": "Ouvrir le formulaire", "qr": "Lien et QR code de cette page", "retour_etudiants": "Toutes les classes",
+    "toutes_categories": "Toutes", "categories": { "recherche": "Recherche", "pedagogie": "Pédagogie", "realisations": "Réalisations", "tutoriels": "Tutoriels" }, "filtre": "Catégories",
+    "aucun_article": "Aucun article publié pour le moment.", "references": "Références", "article_langue": "en français",
+    "captures": "Captures d’écran", "capture": "Capture d’écran de", "liens": "Liens", "play_store": "Play Store", "site": "Site", "code": "Code source", "confidentialite": "Politique de confidentialité",
+    "courriel": "Courriel", "telephone": "Téléphone", "contact_intro": "Le plus simple est de m’écrire par courriel.",
+    "types": { "cours": "Cours", "td": "Travaux dirigés", "tp": "Travaux pratiques", "serie": "Série d’exercices", "correction": "Correction", "autre": "Document" },
+    "etablissements": { "est": "École Supérieure de Technologie de Laâyoune", "lissane": "Lycée Lissane Eddine Ben Al Khatib, Laâyoune", "alamine": "Collège Al Amine", "autre": "Autre établissement" },
+    "introuvable": "Page introuvable", "introuvable_texte": "Cette page n’existe pas ou a changé d’adresse.", "accueil": "Retour à l’accueil"
+  },
+  "ar": {
+    "autre_langue": "Français", "autre_code": "fr", "aller": "الانتقال إلى المحتوى", "menu": "القائمة الرئيسية",
+    "titres": { "a-propos": "نبذة عني", "cv": "السيرة الذاتية", "enseignement": "التدريس", "realisations": "الإنجازات", "articles": "المقالات", "etudiants": "فضاء الطلبة", "archives": "أرشيف الإعلانات", "contact": "للتواصل" },
+    "nav": { "a-propos": "نبذة", "cv": "السيرة الذاتية", "enseignement": "التدريس", "realisations": "الإنجازات", "articles": "المقالات", "etudiants": "الطلبة", "contact": "للتواصل" },
+    "voir_cv": "الاطلاع على السيرة الذاتية", "voir_apropos": "نبذة عني", "derniers_articles": "آخر المقالات", "tous_articles": "كل المقالات",
+    "pdf": "تحميل السيرة الذاتية (PDF)", "experience": "التجربة المهنية", "formation": "التكوين", "competences": "المهارات", "langues": "اللغات", "certificats": "الشهادات والتكوينات القصيرة", "publications": "المنشورات والمداخلات",
+    "depuis": "منذ", "en_cours": "حاليا", "mention": "الميزة", "deux_points": ":",
+    "annee": "السنة الجامعية", "etudiants_intro": "اختر قسمك لقراءة الإعلانات الجارية وفتح موارد الدرس.",
+    "annonces": "الإعلانات", "aucune_annonce": "لا توجد إعلانات حاليا.", "ressources": "الموارد", "aucune_ressource": "لا توجد موارد حاليا.", "aucune_classe": "لا توجد أقسام نشطة حاليا.",
+    "modules": "الوحدات", "toutes_classes": "كل الأقسام", "annonces_passees": "الإعلانات السابقة", "archives_vides": "لا توجد إعلانات في الأرشيف.",
+    "document": "فتح الوثيقة (PDF)", "lien": "فتح الرابط", "formulaire": "فتح الاستمارة", "qr": "رابط هذه الصفحة ورمز QR", "retour_etudiants": "كل الأقسام",
+    "toutes_categories": "الكل", "categories": { "recherche": "البحث", "pedagogie": "البيداغوجيا", "realisations": "الإنجازات", "tutoriels": "دروس تطبيقية" }, "filtre": "التصنيفات",
+    "aucun_article": "لا توجد مقالات منشورة حاليا.", "references": "المراجع", "article_langue": "بالعربية",
+    "captures": "صور من التطبيق", "capture": "صورة من", "liens": "روابط", "play_store": "Play Store", "site": "الموقع", "code": "الشفرة المصدرية", "confidentialite": "سياسة الخصوصية",
+    "courriel": "البريد الإلكتروني", "telephone": "الهاتف", "contact_intro": "أسهل وسيلة للتواصل معي هي البريد الإلكتروني.",
+    "types": { "cours": "درس", "td": "أعمال توجيهية", "tp": "أعمال تطبيقية", "serie": "سلسلة تمارين", "correction": "تصحيح", "autre": "وثيقة" },
+    "etablissements": { "est": "المدرسة العليا للتكنولوجيا بالعيون", "lissane": "ثانوية لسان الدين بن الخطيب، العيون", "alamine": "إعدادية الأمين", "autre": "مؤسسة أخرى" },
+    "introuvable": "الصفحة غير موجودة", "introuvable_texte": "هذه الصفحة غير موجودة أو تغير عنوانها.", "accueil": "العودة إلى الصفحة الرئيسية"
+  }
 }

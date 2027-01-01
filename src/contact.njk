@@ -1,0 +1,15 @@
+---
+pagination: { data: langues, size: 1, alias: lang }
+cle: contact
+chemin: contact/
+permalink: "{{ '/ar/' if lang == 'ar' else '/' }}{{ chemin }}"
+---
+<h1>{{ titre }}</h1>
+<p class="intro">{{ t.contact_intro }}</p>
+<dl class="groupes">
+<dt>{{ t.courriel }}</dt><dd><a href="mailto:{{ profil.courriel }}"><bdi>{{ profil.courriel }}</bdi></a></dd>
+{% if profil.telephone %}<dt>{{ t.telephone }}</dt><dd><bdi>{{ profil.telephone }}</bdi></dd>{% endif %}
+{% set l = profil.linkedin | lienWeb %}{% if l %}<dt>LinkedIn</dt><dd><a href="{{ l }}"><bdi>{{ l }}</bdi></a></dd>{% endif %}
+{% set l = profil.github | lienWeb %}{% if l %}<dt>GitHub</dt><dd><a href="{{ l }}"><bdi>{{ l }}</bdi></a></dd>{% endif %}
+{% for x in profil.liens %}{% set l = x.adresse | lienWeb %}{% if l %}<dt><bdi>{{ x.nom }}</bdi></dt><dd><a href="{{ l }}"><bdi>{{ l }}</bdi></a></dd>{% endif %}{% endfor %}
+</dl>

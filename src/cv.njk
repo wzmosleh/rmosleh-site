@@ -1,0 +1,64 @@
+---
+pagination: { data: langues, size: 1, alias: lang }
+cle: cv
+chemin: cv/
+permalink: "{{ '/ar/' if lang == 'ar' else '/' }}{{ chemin }}"
+---
+<div class="cv">
+<header class="cv-tete">
+<div>
+<p class="sur-titre">{{ titre }}</p>
+<h1>{{ "رشيد مصلح" if lang == "ar" else profil.nom }}</h1>
+<p class="cv-contact"><a href="mailto:{{ profil.courriel }}"><bdi>{{ profil.courriel }}</bdi></a>{% if profil.telephone %}<bdi>{{ profil.telephone }}</bdi>{% endif %}<span>{{ "العيون، المغرب" if lang == "ar" else "Laâyoune, Maroc" }}</span></p>
+</div>
+<p class="sans-impression"><a class="bouton" href="/documents/cv-rachid-mosleh{{ '-ar' if lang == 'ar' }}.pdf">{{ t.pdf }}</a></p>
+</header>
+<p class="intro">{{ profil | tr("intro", lang) }}</p>
+<div class="cv-colonnes">
+<div>
+<section>
+<h2>{{ t.experience }}</h2>
+<ol class="frise">
+{% for e in cv.experience %}<li>
+<span class="date">{% if e.de and e.a %}<bdi>{{ e.de }}</bdi>–<bdi>{{ e.a }}</bdi>{% elif e.de %}{{ t.depuis }} {{ e.de }}{% elif e.a %}{{ e.a }}{% else %}{{ t.en_cours }}{% endif %}</span>
+<div><h3>{{ e | tr("poste", lang) }}</h3>
+{% set lieu = e | tr("etablissement", lang) %}{% if lieu %}<p class="lieu">{{ lieu }}</p>{% endif %}
+{% set desc = e | tr("description", lang) %}{% if desc %}<p>{{ desc }}</p>{% endif %}</div>
+</li>
+{% endfor %}</ol>
+</section>
+<section>
+<h2>{{ t.formation }}</h2>
+<ol class="frise">
+{% for f in cv.formation %}<li>
+<span class="date">{{ f.annee }}</span>
+<div><h3>{{ f | tr("diplome", lang) }}</h3>
+{% set eta = f | tr("etablissement", lang) %}{% set ville = f | tr("ville", lang) %}{% set mention = f | tr("mention", lang) %}
+{% if eta or ville %}<p class="lieu">{{ eta }}{% if eta and ville %}{{ "، " if lang == "ar" else ", " }}{% endif %}{{ ville }}</p>{% endif %}
+{% if mention %}<p class="lieu">{{ t.mention }}{{ t.deux_points if lang == "ar" }} {{ mention }}</p>{% endif %}</div>
+</li>
+{% endfor %}</ol>
+</section>
+{% for bloc in [{ titre: t.certificats, liste: cv.certificats }, { titre: t.publications, liste: cv.publications }] %}{% if bloc.liste and bloc.liste.length %}<section>
+<h2>{{ bloc.titre }}</h2>
+<ol class="frise">
+{% for c in bloc.liste %}<li><span class="date">{{ c.annee }}</span><div><h3><bdi>{{ c.titre }}</bdi></h3>{% if c.detail %}<p class="lieu"><bdi>{{ c.detail }}</bdi></p>{% endif %}</div></li>
+{% endfor %}</ol>
+</section>{% endif %}{% endfor %}
+</div>
+<div>
+<section>
+<h2>{{ t.competences }}</h2>
+<dl class="groupes">
+{% for c in cv.competences %}<dt>{{ c | tr("groupe", lang) }}</dt><dd>{% for e in c | tr("elements", lang) %}<bdi>{{ e }}</bdi>{% if not loop.last %}{{ "، " if lang == "ar" else ", " }}{% endif %}{% endfor %}</dd>
+{% endfor %}</dl>
+</section>
+<section>
+<h2>{{ t.langues }}</h2>
+<ul class="simple">
+{% for l in cv.langues %}{% set niveau = l | tr("niveau", lang) %}<li>{{ l | tr("langue", lang) }}{% if niveau %}{{ t.deux_points }} {{ niveau }}{% endif %}</li>
+{% endfor %}</ul>
+</section>
+</div>
+</div>
+</div>

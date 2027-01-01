@@ -1,0 +1,16 @@
+---
+pagination: { data: langues, size: 1, alias: lang }
+cle: archives
+chemin: etudiants/archives/
+permalink: "{{ '/ar/' if lang == 'ar' else '/' }}{{ chemin }}"
+---
+<p class="sur-titre"><a href="{{ racine }}etudiants/">{{ t.retour_etudiants }}</a></p>
+<h1>{{ titre }}</h1>
+{% set archive = true %}
+{% for annee in contenu.archives | par("annee") %}
+<section class="rubrique">
+<h2><bdi>{{ annee.nom }}</bdi></h2>
+<div>{% for a in annee.elements %}{% include "annonce.njk" %}{% endfor %}</div>
+</section>
+{% else %}<p>{{ t.archives_vides }}</p>
+{% endfor %}
