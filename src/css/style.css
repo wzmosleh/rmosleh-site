@@ -72,7 +72,7 @@ main { padding: 2.5rem 0 2rem; }
 .accueil h1 { font-size: clamp(2.3rem, 9vw, 3.5rem); margin-bottom: 1rem; }
 .accueil .actions { margin-top: 1.5rem; }
 .avec-photo { display: grid; gap: 1.5rem; }
-.avec-photo img { width: 9.5rem; height: 9.5rem; object-fit: cover; object-position: top; border-radius: 50%; }
+.avec-photo img { width: 13rem; height: 13rem; object-fit: cover; object-position: top; border-radius: 50%; }
 
 .rubrique { border-top: 1px solid var(--filet); padding: 1.75rem 0; }
 .rubrique > h2 { margin-bottom: 1rem; }
@@ -88,7 +88,7 @@ main { padding: 2.5rem 0 2rem; }
 .groupes dt { font-weight: 600; }
 .groupes dd { margin: 0 0 0.9rem; }
 @media (min-width: 48rem) {
-  .avec-photo { grid-template-columns: 1fr 9.5rem; gap: 3rem; align-items: start; }
+  .avec-photo { grid-template-columns: 1fr 13rem; gap: 3rem; align-items: start; }
   .rubrique { display: grid; grid-template-columns: 15rem 1fr; gap: 3rem; }
 }
 
