@@ -1,5 +1,5 @@
 ---
-pagination: { data: contenu.pagesClasses, size: 1, alias: p }
+pagination: { data: contenu.pagesClasses, size: 1, addAllPagesToCollections: true, alias: p }
 permalink: "{{ '/ar/' if p.lang == 'ar' else '/' }}etudiants/{{ p.x.adresse }}/"
 eleventyComputed:
   lang: "{{ p.lang }}"

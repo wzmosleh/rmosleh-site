@@ -1,5 +1,5 @@
 ---
-pagination: { data: langues, size: 1, alias: lang }
+pagination: { data: langues, size: 1, addAllPagesToCollections: true, alias: lang }
 cle: a-propos
 chemin: a-propos/
 permalink: "{{ '/ar/' if lang == 'ar' else '/' }}{{ chemin }}"
