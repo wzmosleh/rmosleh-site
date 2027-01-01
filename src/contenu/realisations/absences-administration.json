@@ -2,6 +2,7 @@
   "nom_fr": "Absences et tâches administratives",
   "nom_en": "Absences and administrative tasks",
   "ordre": 5,
+  "publiee": false,
   "cv": false,
   "courte_fr": "Application de gestion des absences et des tâches administratives, réalisée pour une école privée.",
   "courte_en": "Application for managing absences and administrative tasks, built for a private school.",

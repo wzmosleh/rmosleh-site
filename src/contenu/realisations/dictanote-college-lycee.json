@@ -2,6 +2,7 @@
   "nom_fr": "Dictanote collège et lycée",
   "nom_en": "Dictanote for secondary schools",
   "ordre": 2,
+  "publiee": false,
   "cv": false,
   "courte_fr": "Application pour faire l’appel et saisir les notes à la voix, au collège et au lycée.",
   "courte_en": "Application for taking attendance and entering marks by voice, for lower and upper secondary schools.",

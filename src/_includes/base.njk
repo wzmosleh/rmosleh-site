@@ -24,7 +24,7 @@
 <a class="signature" href="{{ '' | adresse(lang) }}">{{ nomSite }}</a>
 <a class="langue" lang="{{ t.autre_code }}" hreflang="{{ t.autre_code }}" href="{{ cheminAutre | adresse(t.autre_code) }}">{{ t.autre_langue }}</a>
 <nav aria-label="{{ t.menu }}"><ul>
-{% for cle, nom in t.nav %}{% if cle != "articles" or contenu.articles.length %}<li><a href="{{ (cle + '/') | adresse(lang) }}"{% if chemin and chemin.startsWith(cle + "/") %} aria-current="{{ 'page' if chemin == cle + '/' else 'true' }}"{% endif %}>{{ nom }}</a></li>
+{% for cle, nom in t.nav %}{% if (cle != "articles" or contenu.articles.length) and (cle != "realisations" or contenu.realisations.length) %}<li><a href="{{ (cle + '/') | adresse(lang) }}"{% if chemin and chemin.startsWith(cle + "/") %} aria-current="{{ 'page' if chemin == cle + '/' else 'true' }}"{% endif %}>{{ nom }}</a></li>
 {% endif %}{% endfor %}</ul></nav>
 </header>
 <main id="contenu">

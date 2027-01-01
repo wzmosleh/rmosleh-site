@@ -92,6 +92,7 @@ export default function () {
   const categories = [...new Set(articles.map((a) => a.categorie))].sort();
 
   const realisations = lire("realisations")
+    .filter((r) => r.publiee)
     // Une page de détail seulement s'il y a quelque chose de plus à montrer.
     .map((r) => ({
       ...r,
@@ -109,6 +110,7 @@ export default function () {
     articles,
     categories,
     realisations,
+    languesRealisations: realisations.length ? langues : [],
     realisationsCv: realisations.filter((r) => r.cv),
     pagesClasses: parLangue(actives),
     pagesRealisations: parLangue(realisations.filter((r) => r.detail)),

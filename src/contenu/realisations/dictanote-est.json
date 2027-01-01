@@ -2,6 +2,7 @@
   "nom_fr": "Dictanote EST",
   "nom_en": "",
   "ordre": 1,
+  "publiee": false,
   "cv": false,
   "courte_fr": "Application Android pour faire l’appel et saisir les notes à la voix, dans l’enseignement supérieur.",
   "courte_en": "Android application for taking attendance and entering marks by voice, for higher education.",

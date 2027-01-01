@@ -41,6 +41,7 @@ Présentation de la page CV :
 - titre professionnel, profil court, photo ;
 - expérience et formation de la plus récente à la plus ancienne, dates à droite ;
 - ordre : profil, expérience, formation, compétences, langues ;
+- les réalisations en cours de développement restent cachées sur tout le site ; « Publier sur le site » les affiche une fois terminées ;
 - une réalisation n'entre dans le CV que si « Afficher dans le CV » est activé, une fois terminée et officielle ;
 - compétences par groupes (pédagogie, programmation, web, conception et données, IA, systèmes et réseaux), sans note ni barre de niveau ;
 - aucune mention d'un doctorat, ni dans le CV ni ailleurs sur le site, tant qu'il n'a pas commencé ;
