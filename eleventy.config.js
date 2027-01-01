@@ -7,14 +7,26 @@ import QRCode from "qrcode";
 const polices = {
   "source-serif-4": ["latin-400", "latin-600"],
   "source-sans-3": ["latin-400", "latin-600"],
-  amiri: ["arabic-700"],
-  "noto-naskh-arabic": ["arabic-400", "arabic-600"],
 };
 
 const md = new MarkdownIt({ linkify: true, typographer: false }).use(katexModule.default || katexModule, {
   output: "mathml",
   throwOnError: false,
 });
+
+// Adresses anglaises des rubriques : /realisations/ devient /en/projects/.
+const RUBRIQUES_EN = {
+  "a-propos": "about",
+  enseignement: "teaching",
+  realisations: "projects",
+  etudiants: "students",
+  archives: "archive",
+  categorie: "category",
+};
+function adresse(chemin, lang) {
+  if (lang !== "en") return `/${chemin}`;
+  return `/en/${chemin.split("/").map((s, i) => (i < 2 && RUBRIQUES_EN[s]) || s).join("/")}`;
+}
 
 const LIEN_WEB = /^https?:\/\//i;
 
@@ -93,11 +105,13 @@ export default function (config) {
     const v = fiche[`${champ}_${lang}`];
     return v && v.length ? v : fiche[`${champ}_fr`];
   });
+  config.addFilter("adresse", adresse);
+  config.addFilter("lignes", (texte) => (texte || "").split("\n").map((l) => l.trim()).filter(Boolean));
   config.addFilter("markdown", (texte) => videos(md.render(texte || "")));
   config.addFilter("lienWeb", (liens) => (LIEN_WEB.test(liens || "") ? liens : ""));
   config.addFilter("formulaireIntegre", formulaireIntegre);
   config.addFilter("dateLongue", (jour, lang, semaine) =>
-    new Intl.DateTimeFormat(lang === "ar" ? "ar-MA" : "fr-FR", {
+    new Intl.DateTimeFormat(lang === "en" ? "en-GB" : "fr-FR", {
       weekday: semaine ? "long" : undefined,
       day: "numeric",
       month: "long",
@@ -105,7 +119,7 @@ export default function (config) {
       timeZone: "UTC",
     }).format(new Date(`${jour}T00:00:00Z`)),
   );
-  config.addFilter("heure", (h, lang) => (lang === "ar" ? h : h.replace(/^0/, "").replace(":", "h")));
+  config.addFilter("heure", (h, lang) => (lang === "en" ? h : h.replace(/^0/, "").replace(":", "h")));
   config.addFilter("par", (liste, cle) => {
     const groupes = new Map();
     for (const x of liste) groupes.set(x[cle], [...(groupes.get(x[cle]) || []), x]);

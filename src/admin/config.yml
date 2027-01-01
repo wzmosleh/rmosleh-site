@@ -28,7 +28,7 @@ collections:
         label: Langue
         widget: select
         default: fr
-        options: [{ label: Français, value: fr }, { label: العربية, value: ar }]
+        options: [{ label: Français, value: fr }, { label: English, value: en }]
       - { name: toutes, label: Toutes mes classes, widget: boolean, default: false, required: false }
       - name: classes
         label: Classes visées
@@ -104,7 +104,7 @@ collections:
         label: Langue
         widget: select
         default: fr
-        options: [{ label: Français, value: fr }, { label: العربية, value: ar }]
+        options: [{ label: Français, value: fr }, { label: English, value: en }]
       - name: categorie
         label: Catégorie
         widget: select
@@ -129,15 +129,16 @@ collections:
     format: json
     create: true
     slug: "{{slug}}"
-    identifier_field: nom
-    summary: "{{nom}}"
+    identifier_field: nom_fr
+    summary: "{{nom_fr}}"
     fields:
-      - { name: nom, label: Nom, widget: string }
+      - { name: nom_fr, label: Nom (français), widget: string }
+      - { name: nom_en, label: Nom (anglais), widget: string, required: false }
       - { name: ordre, label: Ordre d'affichage, widget: number, default: 10, required: false }
       - { name: courte_fr, label: Description courte (français), widget: text }
-      - { name: courte_ar, label: Description courte (arabe), widget: text, required: false }
-      - { name: longue_fr, label: Description longue (français), widget: markdown }
-      - { name: longue_ar, label: Description longue (arabe), widget: markdown, required: false }
+      - { name: courte_en, label: Description courte (anglais), widget: text, required: false }
+      - { name: longue_fr, label: Description longue (français), widget: markdown, required: false }
+      - { name: longue_en, label: Description longue (anglais), widget: markdown, required: false }
       - { name: captures, label: Captures d'écran, widget: image, multiple: true, required: false, hint: "Sans aucun nom ni photo d'étudiant." }
       - { name: play_store, label: Lien Play Store, widget: string, required: false }
       - { name: site, label: Lien du site, widget: string, required: false }
@@ -181,9 +182,9 @@ collections:
         fields:
           - { name: nom, label: Nom complet, widget: string }
           - { name: titre_fr, label: Titre affiché (français), widget: string }
-          - { name: titre_ar, label: Titre affiché (arabe), widget: string }
+          - { name: titre_en, label: Titre affiché (anglais), widget: string }
           - { name: intro_fr, label: Présentation (français), widget: text }
-          - { name: intro_ar, label: Présentation (arabe), widget: text }
+          - { name: intro_en, label: Présentation (anglais), widget: text }
           - { name: photo, label: Photo, widget: image, required: false }
           - { name: courriel, label: Courriel, widget: string }
           - { name: telephone, label: Téléphone (public), widget: string, required: false, hint: "Un numéro écrit ici est visible par tout le monde, sur le site et dans le PDF. Laisser vide pour ne pas le publier." }
@@ -202,6 +203,10 @@ collections:
         file: src/_data/cv.json
         format: json
         fields:
+          - { name: accroche_fr, label: Titre professionnel (français), widget: string }
+          - { name: accroche_en, label: Titre professionnel (anglais), widget: string }
+          - { name: profil_fr, label: Profil (français), widget: text }
+          - { name: profil_en, label: Profil (anglais), widget: text }
           - name: experience
             label: Expérience
             label_singular: Expérience
@@ -211,11 +216,11 @@ collections:
               - { name: de, label: De (année), widget: string, required: false }
               - { name: a, label: À (année), widget: string, required: false, hint: "Vide : en cours" }
               - { name: poste_fr, label: Poste (français), widget: string }
-              - { name: poste_ar, label: Poste (arabe), widget: string, required: false }
+              - { name: poste_en, label: Poste (anglais), widget: string, required: false }
               - { name: etablissement_fr, label: Établissement (français), widget: string, required: false }
-              - { name: etablissement_ar, label: Établissement (arabe), widget: string, required: false }
-              - { name: description_fr, label: Description (français), widget: text, required: false }
-              - { name: description_ar, label: Description (arabe), widget: text, required: false }
+              - { name: etablissement_en, label: Établissement (anglais), widget: string, required: false }
+              - { name: description_fr, label: Description (français), widget: text, required: false, hint: "Une ligne par point." }
+              - { name: description_en, label: Description (anglais), widget: text, required: false }
           - name: formation
             label: Formation
             label_singular: Diplôme
@@ -224,13 +229,13 @@ collections:
             fields:
               - { name: annee, label: Année, widget: string }
               - { name: diplome_fr, label: Diplôme (français), widget: string }
-              - { name: diplome_ar, label: Diplôme (arabe), widget: string, required: false }
+              - { name: diplome_en, label: Diplôme (anglais), widget: string, required: false }
               - { name: etablissement_fr, label: Établissement (français), widget: string, required: false }
-              - { name: etablissement_ar, label: Établissement (arabe), widget: string, required: false }
+              - { name: etablissement_en, label: Établissement (anglais), widget: string, required: false }
               - { name: ville_fr, label: Ville (français), widget: string, required: false }
-              - { name: ville_ar, label: Ville (arabe), widget: string, required: false }
+              - { name: ville_en, label: Ville (anglais), widget: string, required: false }
               - { name: mention_fr, label: Mention (français), widget: string, required: false }
-              - { name: mention_ar, label: Mention (arabe), widget: string, required: false }
+              - { name: mention_en, label: Mention (anglais), widget: string, required: false }
           - name: competences
             label: Compétences
             label_singular: Groupe
@@ -238,9 +243,9 @@ collections:
             summary: "{{groupe_fr}}"
             fields:
               - { name: groupe_fr, label: Groupe (français), widget: string }
-              - { name: groupe_ar, label: Groupe (arabe), widget: string, required: false }
+              - { name: groupe_en, label: Groupe (anglais), widget: string, required: false }
               - { name: elements_fr, label: Éléments (français), widget: list, field: { name: element, label: Élément, widget: string } }
-              - { name: elements_ar, label: "Éléments (arabe, si différents)", widget: list, required: false, field: { name: element, label: Élément, widget: string } }
+              - { name: elements_en, label: "Éléments (anglais, si différents)", widget: list, required: false, field: { name: element, label: Élément, widget: string } }
           - name: langues
             label: Langues
             label_singular: Langue
@@ -248,9 +253,9 @@ collections:
             summary: "{{langue_fr}}"
             fields:
               - { name: langue_fr, label: Langue (français), widget: string }
-              - { name: langue_ar, label: Langue (arabe), widget: string, required: false }
-              - { name: niveau_fr, label: Niveau (français), widget: string, required: false }
-              - { name: niveau_ar, label: Niveau (arabe), widget: string, required: false }
+              - { name: langue_en, label: Langue (anglais), widget: string, required: false }
+              - { name: niveau_fr, label: Niveau (français), widget: string, required: false, hint: "Exemple : langue maternelle, C1, B2" }
+              - { name: niveau_en, label: Niveau (anglais), widget: string, required: false }
           - name: certificats
             label: Certificats et formations courtes
             label_singular: Certificat
@@ -274,4 +279,4 @@ collections:
         format: json
         fields:
           - { name: texte_fr, label: Texte (français), widget: markdown }
-          - { name: texte_ar, label: Texte (arabe), widget: markdown }
+          - { name: texte_en, label: Texte (anglais), widget: markdown }

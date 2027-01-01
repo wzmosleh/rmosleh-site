@@ -2,7 +2,7 @@
 pagination: { data: langues, size: 1, addAllPagesToCollections: true, alias: lang }
 cle: a-propos
 chemin: a-propos/
-permalink: "{{ '/ar/' if lang == 'ar' else '/' }}{{ chemin }}"
+permalink: "{{ chemin | adresse(lang) }}"
 ---
 <h1>{{ titre }}</h1>
 <div class="texte">{{ apropos | tr("texte", lang) | markdown | safe }}</div>

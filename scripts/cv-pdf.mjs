@@ -32,7 +32,7 @@ await new Promise((ok) => serveur.listen(0, "127.0.0.1", ok));
 const dossier = path.join(site, "documents");
 fs.mkdirSync(dossier, { recursive: true });
 try {
-  for (const [page, nom] of [["cv/", "cv-rachid-mosleh.pdf"], ["ar/cv/", "cv-rachid-mosleh-ar.pdf"]]) {
+  for (const [page, nom] of [["cv/", "cv-rachid-mosleh.pdf"], ["en/cv/", "cv-rachid-mosleh-en.pdf"]]) {
     const sortie = path.join(dossier, nom);
     const profil = fs.mkdtempSync(path.join(os.tmpdir(), "cv-pdf-"));
     fs.rmSync(sortie, { force: true });

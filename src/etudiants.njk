@@ -2,7 +2,7 @@
 pagination: { data: langues, size: 1, addAllPagesToCollections: true, alias: lang }
 cle: etudiants
 chemin: etudiants/
-permalink: "{{ '/ar/' if lang == 'ar' else '/' }}{{ chemin }}"
+permalink: "{{ chemin | adresse(lang) }}"
 ---
 <h1>{{ titre }}</h1>
 <p class="intro">{{ t.etudiants_intro }}</p>
@@ -10,9 +10,9 @@ permalink: "{{ '/ar/' if lang == 'ar' else '/' }}{{ chemin }}"
 <section class="rubrique">
 <h2>{{ (e.elements[0].etablissement_autre or t.etablissements.autre) if e.nom == "autre" else t.etablissements[e.nom] }}</h2>
 <ul class="liste">
-{% for c in e.elements %}<li><h3><a href="{{ racine }}etudiants/{{ c.adresse }}/"><bdi>{{ c.nom }}</bdi></a></h3><p class="meta"><bdi>{{ c.annee }}</bdi></p></li>
+{% for c in e.elements %}<li><h3><a href="{{ ('etudiants/' + c.adresse + '/') | adresse(lang) }}"><bdi>{{ c.nom }}</bdi></a></h3><p class="meta"><bdi>{{ c.annee }}</bdi></p></li>
 {% endfor %}</ul>
 </section>
 {% else %}<p>{{ t.aucune_classe }}</p>
 {% endfor %}
-<p><a href="{{ racine }}etudiants/archives/">{{ t.annonces_passees }}</a></p>
+<p><a href="{{ 'etudiants/archives/' | adresse(lang) }}">{{ t.annonces_passees }}</a></p>

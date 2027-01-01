@@ -24,7 +24,7 @@
   - Page `rmosleh.com/admin`, connexion avec son compte GitHub, utilisable depuis le téléphone.
   - Chaque type de contenu a son formulaire, avec seulement les champs dont il a besoin (liste dans `SPEC.md`).
   - Après « Publier », le site se met à jour seul.
-- Langues : français et arabe (de droite à gauche), anglais plus tard. Chaque contenu dit sa langue.
+- Langues : français et anglais (`/en/`). Le professeur a demandé de retirer l'arabe du site (janvier 2027). Chaque contenu dit sa langue.
 - Public visé par les annonces : surtout l'enseignement supérieur (BTS et EST, et toute autre institution universitaire plus tard).
   - Le collège reste possible mais rare. Le professeur ne publiera pour le collège que si c'est nécessaire.
   - Le formulaire des classes doit quand même le permettre.
@@ -55,7 +55,7 @@
   - pas de formules creuses ni de phrases gonflées ;
   - pas de « Bienvenue sur mon site ».
   Le site doit avoir l'air fait par une personne, avec soin.
-- Une couleur dominante et une couleur d'accent, beaucoup de blanc, une belle typographie (une police pour les titres, une pour le texte, avec une police arabe de qualité pour les pages en arabe).
+- Une couleur dominante et une couleur d'accent, beaucoup de blanc, une belle typographie (une police pour les titres, une pour le texte).
   - Une seule photo du professeur sur l'accueil.
   - Propose deux ou trois pistes de palette et de polices au professeur avant de figer le style.
 - Le CV doit être présenté de façon très soignée et professionnelle. C'est une page vitrine, pas une liste brute (voir `SPEC.md`, section CV).
@@ -84,6 +84,6 @@
 3. Pages publiques : accueil, à propos, CV, enseignement, réalisations, articles, espace étudiants, contact.
 4. Administration : les formulaires de `SPEC.md`, testés par le professeur depuis son téléphone.
 5. Remplir avec le contenu de départ, lui faire relire, corriger.
-6. Vérifier : accessibilité (contrastes, textes alternatifs), vitesse, affichage arabe et français, impression du CV, aucun pisteur chargé (onglet réseau vide de domaines tiers, sauf les formulaires qu'il intègre lui-même).
+6. Vérifier : accessibilité (contrastes, textes alternatifs), vitesse, affichage français et anglais, impression du CV, aucun pisteur chargé (onglet réseau vide de domaines tiers, sauf les formulaires qu'il intègre lui-même).
 
 Montre chaque étape au professeur avant de passer à la suivante.

@@ -2,9 +2,9 @@
 pagination: { data: langues, size: 1, addAllPagesToCollections: true, alias: lang }
 cle: realisations
 chemin: realisations/
-permalink: "{{ '/ar/' if lang == 'ar' else '/' }}{{ chemin }}"
+permalink: "{{ chemin | adresse(lang) }}"
 ---
 <h1>{{ titre }}</h1>
 <ul class="liste">
-{% for r in contenu.realisations %}<li><h2><a href="{{ racine }}realisations/{{ r.fiche }}/"><bdi>{{ r.nom }}</bdi></a></h2><p>{{ r | tr("courte", lang) }}</p></li>
+{% for r in contenu.realisations %}<li><h2>{% if r.detail %}<a href="{{ ('realisations/' + r.fiche + '/') | adresse(lang) }}">{{ r | tr("nom", lang) }}</a>{% else %}{{ r | tr("nom", lang) }}{% endif %}</h2><p>{{ r | tr("courte", lang) }}</p></li>
 {% endfor %}</ul>

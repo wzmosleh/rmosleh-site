@@ -2,9 +2,9 @@
 pagination: { data: langues, size: 1, addAllPagesToCollections: true, alias: lang }
 cle: archives
 chemin: etudiants/archives/
-permalink: "{{ '/ar/' if lang == 'ar' else '/' }}{{ chemin }}"
+permalink: "{{ chemin | adresse(lang) }}"
 ---
-<p class="sur-titre"><a href="{{ racine }}etudiants/">{{ t.retour_etudiants }}</a></p>
+<p class="sur-titre"><a href="{{ 'etudiants/' | adresse(lang) }}">{{ t.retour_etudiants }}</a></p>
 <h1>{{ titre }}</h1>
 {% set archive = true %}
 {% for annee in contenu.archives | par("annee") %}

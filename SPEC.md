@@ -16,14 +16,14 @@
 | `/contact` | Courriel, LinkedIn, GitHub. Pas de formulaire de contact qui stocke des données. |
 | `/admin` | Administration (CMS). |
 
-En arabe, les mêmes pages sous `/ar/…`. Un bouton de langue en haut, discret.
+En anglais, les mêmes pages sous `/en/…`. Un bouton de langue en haut, discret.
 
 ## 2. Formulaires de l'administration
 
 Chaque formulaire n'a que les champs listés. Les listes répétables ont un bouton « Ajouter ».
 
 ### Profil (un seul, modifiable)
-- Nom complet ; titre affiché (« Professeur R-MOSLEH ») ; phrase de présentation (fr, ar) ; photo.
+- Nom complet ; titre affiché (« Professeur R-MOSLEH ») ; phrase de présentation (fr, en) ; photo.
 - Courriel ; téléphone (facultatif, caché par défaut) ; LinkedIn ; GitHub ; autres liens.
 
 Changer le courriel ici le change partout (contact, CV, pied de page, PDF).
@@ -37,8 +37,9 @@ Changer le courriel ici le change partout (contact, CV, pied de page, PDF).
 - Publications et communications (répétable, pour plus tard).
 
 Présentation de la page CV :
-- mise en page de CV professionnel, sur une ou deux colonnes selon l'écran ;
-- frise chronologique sobre pour la formation et l'expérience ;
+- mise en page de CV professionnel, sur une seule colonne, lisible par les logiciels de recrutement (ATS) ;
+- titre professionnel, profil court, photo ;
+- expérience et formation de la plus récente à la plus ancienne, dates à droite ;
 - compétences par groupes ;
 - impression propre en noir et blanc, en A4.
 
@@ -125,6 +126,6 @@ Exemple : « Contrôle écrit d'algorithmique, DUT RC S1 et DUT SDIA S1, mercred
 - Chaque formulaire essayé par le professeur depuis son téléphone (ajouter un diplôme, publier une annonce, écrire un article avec une vidéo YouTube).
 - Annonce expirée : elle quitte la page de la classe et apparaît dans les archives.
 - CV : page, impression A4 en noir et blanc et PDF identiques en contenu.
-- Pages arabes : sens de lecture, police, dates.
+- Pages anglaises : textes, adresses, dates.
 - Aucune requête vers un domaine tiers au chargement des pages (hors formulaires et vidéos intégrés par le professeur).
 - Lighthouse : performance et accessibilité au-dessus de 90 sur mobile.

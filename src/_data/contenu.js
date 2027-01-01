@@ -86,14 +86,20 @@ export default function () {
       ...a,
       date: (a.date || "").slice(0, 10) || aujourdhui,
       chemin: `articles/${a.fiche}/`,
-      url: `${a.langue === "ar" ? "/ar" : ""}/articles/${a.fiche}/`,
+      url: `${a.langue === "en" ? "/en" : ""}/articles/${a.fiche}/`,
     }))
     .sort((x, y) => y.date.localeCompare(x.date));
   const categories = [...new Set(articles.map((a) => a.categorie))].sort();
 
-  const realisations = lire("realisations").sort((x, y) => (x.ordre ?? 99) - (y.ordre ?? 99));
+  const realisations = lire("realisations")
+    // Une page de détail seulement s'il y a quelque chose de plus à montrer.
+    .map((r) => ({
+      ...r,
+      detail: Boolean(r.longue_fr || r.captures?.length || r.play_store || r.site || r.code || r.confidentialite),
+    }))
+    .sort((x, y) => (x.ordre ?? 99) - (y.ordre ?? 99));
 
-  const langues = ["fr", "ar"];
+  const langues = ["fr", "en"];
   const parLangue = (liste) => langues.flatMap((lang) => liste.map((x) => ({ lang, x })));
 
   return {
@@ -104,7 +110,7 @@ export default function () {
     categories,
     realisations,
     pagesClasses: parLangue(actives),
-    pagesRealisations: parLangue(realisations),
+    pagesRealisations: parLangue(realisations.filter((r) => r.detail)),
     pagesArticles: parLangue([null, ...categories]),
   };
 }

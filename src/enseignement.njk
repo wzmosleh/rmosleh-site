@@ -2,7 +2,7 @@
 pagination: { data: langues, size: 1, addAllPagesToCollections: true, alias: lang }
 cle: enseignement
 chemin: enseignement/
-permalink: "{{ '/ar/' if lang == 'ar' else '/' }}{{ chemin }}"
+permalink: "{{ chemin | adresse(lang) }}"
 ---
 <h1>{{ titre }}</h1>
 {% for annee in contenu.classes | par("annee") %}
@@ -11,7 +11,7 @@ permalink: "{{ '/ar/' if lang == 'ar' else '/' }}{{ chemin }}"
 <div>
 {% for e in annee.elements | par("etablissement") %}
 {% for c in e.elements %}{% if loop.first %}<h3 class="etablissement">{{ (c.etablissement_autre or t.etablissements.autre) if c.etablissement == "autre" else t.etablissements[c.etablissement] }}</h3><dl class="groupes">{% endif %}
-<dt><bdi>{{ c.nom }}</bdi></dt><dd>{% for m in c.modules %}<bdi>{{ m }}</bdi>{% if not loop.last %}{{ "، " if lang == "ar" else ", " }}{% endif %}{% endfor %}</dd>
+<dt><bdi>{{ c.nom }}</bdi></dt><dd>{% for m in c.modules %}<bdi>{{ m }}</bdi>{% if not loop.last %}, {% endif %}{% endfor %}</dd>
 {% if loop.last %}</dl>{% endif %}{% endfor %}
 {% endfor %}
 </div>

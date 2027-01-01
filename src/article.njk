@@ -10,7 +10,7 @@ eleventyComputed:
 ---
 <article>
 <h1>{{ a.titre }}</h1>
-<p class="meta"><time datetime="{{ a.date }}">{{ a.date | dateLongue(lang) }}</time>, <a href="{{ racine }}articles/categorie/{{ a.categorie }}/">{{ t.categories[a.categorie] or a.categorie }}</a></p>
+<p class="meta"><time datetime="{{ a.date }}">{{ a.date | dateLongue(lang) }}</time>, <a href="{{ ('articles/categorie/' + a.categorie + '/') | adresse(lang) }}">{{ t.categories[a.categorie] or a.categorie }}</a></p>
 {% if a.couverture %}<img class="couverture" src="{{ a.couverture }}" alt="" loading="eager">{% endif %}
 <div class="texte">{{ a.corps | markdown | safe }}</div>
 {% if a.references and a.references.length %}<section class="texte"><h2>{{ t.references }}</h2><ol>{% for r in a.references %}<li><bdi>{{ r }}</bdi></li>{% endfor %}</ol></section>{% endif %}

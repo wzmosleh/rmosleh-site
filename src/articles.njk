@@ -1,6 +1,6 @@
 ---
 pagination: { data: contenu.pagesArticles, size: 1, addAllPagesToCollections: true, alias: p }
-permalink: "{{ '/ar/' if p.lang == 'ar' else '/' }}articles/{% if p.x %}categorie/{{ p.x }}/{% endif %}"
+permalink: "{{ ('articles/categorie/' + p.x + '/' if p.x else 'articles/') | adresse(p.lang) }}"
 cle: articles
 eleventyComputed:
   lang: "{{ p.lang }}"
@@ -9,8 +9,8 @@ eleventyComputed:
 <h1>{{ titre }}{% if p.x %}{{ t.deux_points }} {{ t.categories[p.x] or p.x }}{% endif %}</h1>
 {% if contenu.articles.length %}
 {% if contenu.categories.length > 1 %}<nav class="filtre" aria-label="{{ t.filtre }}"><ul>
-<li><a href="{{ racine }}articles/"{% if not p.x %} aria-current="page"{% endif %}>{{ t.toutes_categories }}</a></li>
-{% for c in contenu.categories %}<li><a href="{{ racine }}articles/categorie/{{ c }}/"{% if p.x == c %} aria-current="page"{% endif %}>{{ t.categories[c] or c }}</a></li>
+<li><a href="{{ 'articles/' | adresse(lang) }}"{% if not p.x %} aria-current="page"{% endif %}>{{ t.toutes_categories }}</a></li>
+{% for c in contenu.categories %}<li><a href="{{ ('articles/categorie/' + c + '/') | adresse(lang) }}"{% if p.x == c %} aria-current="page"{% endif %}>{{ t.categories[c] or c }}</a></li>
 {% endfor %}</ul></nav>{% endif %}
 {% set liste = contenu.articles | deCategorie(p.x) %}{% include "articles.njk" %}
 {% else %}<p>{{ t.aucun_article }}</p>{% endif %}

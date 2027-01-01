@@ -1,27 +1,27 @@
 ---
 pagination: { data: langues, size: 1, addAllPagesToCollections: true, alias: lang }
 chemin: ""
-permalink: "{{ '/ar/' if lang == 'ar' else '/' }}"
+permalink: "{{ '' | adresse(lang) }}"
 ---
 <section class="accueil{% if profil.photo %} avec-photo{% endif %}">
 <div>
-<h1>{{ "رشيد مصلح" if lang == "ar" else profil.nom }}</h1>
+<h1>{{ profil.nom }}</h1>
 <p class="intro">{{ profil | tr("intro", lang) }}</p>
-<p class="actions"><a class="bouton" href="{{ racine }}cv/">{{ t.voir_cv }}</a> <a href="{{ racine }}a-propos/">{{ t.voir_apropos }}</a></p>
+<p class="actions"><a class="bouton" href="{{ 'cv/' | adresse(lang) }}">{{ t.voir_cv }}</a> <a href="{{ 'a-propos/' | adresse(lang) }}">{{ t.voir_apropos }}</a></p>
 </div>
 {% if profil.photo %}<img src="{{ profil.photo }}" alt="{{ profil.nom }}" loading="eager" sizes="15rem">{% endif %}
 </section>
 {% if contenu.realisations.length %}
 <section class="rubrique">
-<h2><a href="{{ racine }}realisations/">{{ t.titres.realisations }}</a></h2>
+<h2><a href="{{ 'realisations/' | adresse(lang) }}">{{ t.titres.realisations }}</a></h2>
 <ul class="liste">
-{% for r in contenu.realisations | limit(3) %}<li><h3><a href="{{ racine }}realisations/{{ r.fiche }}/"><bdi>{{ r.nom }}</bdi></a></h3><p>{{ r | tr("courte", lang) }}</p></li>
-{% endfor %}</ul>
+{% for r in contenu.realisations | limit(3) %}<li><h3>{% if r.detail %}<a href="{{ ('realisations/' + r.fiche + '/') | adresse(lang) }}">{{ r | tr("nom", lang) }}</a>{% else %}{{ r | tr("nom", lang) }}{% endif %}</h3><p>{{ r | tr("courte", lang) }}</p></li>
+{% endfor %}{% if contenu.realisations.length > 3 %}<li><a href="{{ 'realisations/' | adresse(lang) }}">{{ t.toutes_realisations }}</a></li>{% endif %}</ul>
 </section>
 {% endif %}
 {% if contenu.articles.length %}
 <section class="rubrique">
-<h2><a href="{{ racine }}articles/">{{ t.derniers_articles }}</a></h2>
+<h2><a href="{{ 'articles/' | adresse(lang) }}">{{ t.derniers_articles }}</a></h2>
 <div>{% set liste = contenu.articles | limit(3) %}{% include "articles.njk" %}</div>
 </section>
 {% endif %}

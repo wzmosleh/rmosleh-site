@@ -1,6 +1,6 @@
 ---
 pagination: { data: contenu.pagesClasses, size: 1, addAllPagesToCollections: true, alias: p }
-permalink: "{{ '/ar/' if p.lang == 'ar' else '/' }}etudiants/{{ p.x.adresse }}/"
+permalink: "{{ ('etudiants/' + p.x.adresse + '/') | adresse(p.lang) }}"
 eleventyComputed:
   lang: "{{ p.lang }}"
   chemin: "etudiants/{{ p.x.adresse }}/"
@@ -8,7 +8,7 @@ eleventyComputed:
   description: "{% set a = p.x.annonces[0] %}{% if a %}{{ a.titre | safe }}{% if a.jour %}, {{ a.jour | dateLongue(a.langue or 'fr', true) }}{% endif %}{% if a.heure %}, {{ a.heure | heure(a.langue) }}{% endif %}{% if a.lieu %}, {{ a.lieu | safe }}{% endif %}{% else %}{{ textes[p.lang].titres.etudiants }}, {{ p.x.nom }}{% endif %}"
 ---
 {% set c = p.x %}
-<p class="sur-titre"><a href="{{ racine }}etudiants/">{{ t.retour_etudiants }}</a></p>
+<p class="sur-titre"><a href="{{ 'etudiants/' | adresse(lang) }}">{{ t.retour_etudiants }}</a></p>
 <h1><bdi>{{ c.nom }}</bdi></h1>
 <p class="meta">{{ (c.etablissement_autre or t.etablissements.autre) if c.etablissement == "autre" else t.etablissements[c.etablissement] }}, <bdi>{{ c.annee }}</bdi></p>
 <section class="rubrique">
