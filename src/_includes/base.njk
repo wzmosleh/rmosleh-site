@@ -1,6 +1,7 @@
 {%- set nomSite = profil | tr("titre", lang) -%}
 {%- set resume = description or (profil | tr("intro", lang)) -%}
 {%- set cheminAutre = (autre if autre is defined else chemin) or "" -%}
+{%- from "drapeau.njk" import drapeau -%}
 <!doctype html>
 <html lang="{{ lang }}">
 <head>
@@ -22,7 +23,7 @@
 <a class="evitement" href="#contenu">{{ t.aller }}</a>
 <header class="entete">
 <a class="signature" href="{{ '' | adresse(lang) }}">{{ nomSite }}</a>
-<a class="langue" lang="{{ t.autre_code }}" hreflang="{{ t.autre_code }}" href="{{ cheminAutre | adresse(t.autre_code) }}">{{ t.autre_langue }}</a>
+<a class="langue" lang="{{ t.autre_code }}" hreflang="{{ t.autre_code }}" href="{{ cheminAutre | adresse(t.autre_code) }}" aria-label="{{ t.autre_langue }}" title="{{ t.autre_langue }}">{{ drapeau(t.autre_code) }}</a>
 <nav aria-label="{{ t.menu }}"><ul>
 {% for cle, nom in t.nav %}{% if (cle != "articles" or contenu.articles.length) and (cle != "realisations" or contenu.realisations.length) %}<li><a href="{{ (cle + '/') | adresse(lang) }}"{% if chemin and chemin.startsWith(cle + "/") %} aria-current="{{ 'page' if chemin == cle + '/' else 'true' }}"{% endif %}>{{ nom }}</a></li>
 {% endif %}{% endfor %}</ul></nav>
@@ -31,8 +32,7 @@
 {{ content | safe }}
 </main>
 <footer class="pied">
-<p>{{ profil.nom }}</p>
-<p><a href="mailto:{{ profil.courriel }}"><bdi>{{ profil.courriel }}</bdi></a></p>
+<p>© {{ annee }} {{ profil.nom }}. {{ t.droits }}</p>
 </footer>
 </body>
 </html>

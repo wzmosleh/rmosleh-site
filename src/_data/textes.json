@@ -95,7 +95,8 @@
     "ville": "Laâyoune, Maroc",
     "present": "aujourd’hui",
     "toutes_realisations": "Toutes les réalisations",
-    "en_autre_langue": "en anglais"
+    "en_autre_langue": "en anglais",
+    "droits": "Tous droits réservés."
   },
   "en": {
     "autre_langue": "Français",
@@ -193,6 +194,7 @@
     },
     "introuvable": "Page not found",
     "introuvable_texte": "This page does not exist or has moved.",
-    "accueil": "Back to the home page"
+    "accueil": "Back to the home page",
+    "droits": "All rights reserved."
   }
 }

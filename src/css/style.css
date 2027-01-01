@@ -148,8 +148,10 @@ math[display="block"] { overflow-x: auto; margin: 1rem 0; }
   .cv-competences div { display: grid; grid-template-columns: 13rem 1fr; }
 }
 
-.pied { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; border-top: 1px solid var(--filet); padding: 1.25rem 0 2rem; }
+.pied { border-top: 1px solid var(--filet); padding: 1.25rem 0 2rem; color: var(--gris); font-size: 0.95rem; text-align: center; }
 .pied p { margin: 0; }
+.langue { align-self: center; padding: 0.5rem 0 0.5rem 0.5rem; }
+.drapeau { display: block; width: 1.9rem; height: auto; border: 1px solid var(--filet); }
 
 @page { size: A4; margin: 11mm 16mm; }
 @media print {
