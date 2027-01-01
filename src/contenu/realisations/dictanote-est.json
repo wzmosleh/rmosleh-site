@@ -2,6 +2,7 @@
   "nom_fr": "Dictanote EST",
   "nom_en": "",
   "ordre": 1,
+  "cv": false,
   "courte_fr": "Application Android pour faire l’appel et saisir les notes à la voix, dans l’enseignement supérieur.",
   "courte_en": "Android application for taking attendance and entering marks by voice, for higher education.",
   "longue_fr": "Dictanote EST aide un enseignant à faire l’appel et à tenir ses notes, à la voix ou à la main.\n\n- L’appel : l’enseignant dit « présent », « absent » ou « en retard », ou bien seulement les numéros des absents.\n- Les absences : l’application compte les heures d’absence à partir des séances enregistrées.\n- Les notes : elle calcule la note de contrôle continu à partir du contrôle écrit et des éléments choisis par l’enseignant.\n- Le PV : elle remplit les colonnes de notes du fichier Excel envoyé par l’administration, sans toucher au reste.\n\n## Données\n\nLes données restent sur le téléphone de l’enseignant. L’application n’a pas de serveur et ne demande pas de compte. La reconnaissance vocale est celle du téléphone ; si la langue n’y est pas installée, le son peut être traité par Google. La politique de confidentialité donne le détail.",

@@ -109,6 +109,7 @@ export default function () {
     articles,
     categories,
     realisations,
+    realisationsCv: realisations.filter((r) => r.cv),
     pagesClasses: parLangue(actives),
     pagesRealisations: parLangue(realisations.filter((r) => r.detail)),
     pagesArticles: parLangue([null, ...categories]),

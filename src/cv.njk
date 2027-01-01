@@ -48,9 +48,9 @@ eleventyComputed:
 {% for c in cv.competences %}<div><dt>{{ c | tr("groupe", lang) }}</dt><dd>{{ c | tr("elements", lang) | join(", ") }}</dd></div>
 {% endfor %}</dl>
 </section>
-{% if contenu.realisations.length %}<section>
+{% if contenu.realisationsCv.length %}<section>
 <h2>{{ t.titres.realisations }}</h2>
-{% for r in contenu.realisations %}<article class="cv-ligne">
+{% for r in contenu.realisationsCv %}<article class="cv-ligne">
 <h3>{{ r | tr("nom", lang) }}</h3>
 {% if r.technologies %}<p class="date techno">{{ r.technologies }}</p>
 {% endif %}<p class="lieu">{{ r | tr("courte", lang) }}</p>
