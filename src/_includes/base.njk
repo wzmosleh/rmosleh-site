@@ -16,7 +16,7 @@
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 {% for police in ["source-sans-3-latin-400", "source-serif-4-latin-600"] %}<link rel="preload" href="/fonts/{{ police }}-normal.woff2" as="font" type="font/woff2" crossorigin>
-{% endfor %}<link rel="stylesheet" href="/css/style.css">
+{% endfor %}<link rel="stylesheet" href="/css/style.css?v={{ versionCss }}">
 </head>
 <body>
 <a class="evitement" href="#contenu">{{ t.aller }}</a>
