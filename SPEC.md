@@ -113,7 +113,7 @@ Exemple : « Contrôle écrit d'algorithmique, DUT RC S1 et DUT SDIA S1, mercred
   - Architecture des ordinateurs ;
   - Conception et bases de données ;
   - Analyse informatique (Merise) ;
-  - langage C.
+  - algorithmique, langage C, programmation orientée objet en Java, Python.
 - Également enseigné : Machine Learning et Deep Learning.
 - Compétences :
   - algorithmique, C, C++, Java, JavaScript, Python, PHP, HTML et CSS ;
