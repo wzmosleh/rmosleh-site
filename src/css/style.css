@@ -152,7 +152,8 @@ dt .icone { vertical-align: -0.15em; margin-inline-end: 0.2rem; }
 .pied { border-top: 1px solid var(--filet); padding: 1.25rem 0 2rem; color: var(--gris); font-size: 0.95rem; text-align: center; }
 .pied p { margin: 0; }
 .langue { align-self: center; padding: 0.5rem 0 0.5rem 0.5rem; }
-.drapeau { display: block; width: 1.9rem; height: auto; border: 1px solid var(--filet); }
+.drapeau { display: block; width: 1.75rem; height: 1.75rem; border-radius: 50%; box-shadow: 0 0 0 1px var(--filet); }
+.langue:hover .drapeau, .langue:focus-visible .drapeau { box-shadow: 0 0 0 2px var(--couleur); }
 
 @page { size: A4; margin: 11mm 16mm; }
 @media print {
