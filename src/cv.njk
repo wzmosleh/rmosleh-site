@@ -56,9 +56,9 @@ eleventyComputed:
 {% endif %}<p class="lieu">{{ r | tr("courte", lang) }}</p>
 </article>
 {% endfor %}</section>{% endif %}
-{% for bloc in [{ titre: t.publications, liste: cv.publications }, { titre: t.certificats, liste: cv.certificats }] %}{% if bloc.liste and bloc.liste.length %}<section>
+{% for bloc in [{ titre: t.publications, liste: cv.publications }, { titre: t.certificats, liste: cv.certificats }] %}{% if bloc.liste and bloc.liste.length %}<section class="cv-formation">
 <h2>{{ bloc.titre }}</h2>
-{% for c in bloc.liste %}<article class="cv-ligne"><h3>{{ c.titre }}</h3><p class="date">{{ c.annee }}</p>{% if c.detail %}<p class="lieu">{{ c.detail }}</p>{% endif %}</article>
+{% for c in bloc.liste %}<article class="cv-ligne"><h3>{{ c.titre_en if lang == "en" and c.titre_en else c.titre }}</h3>{% if c.annee %}<p class="date">{{ c.annee }}</p>{% endif %}{% if c.detail %}<p class="lieu">{{ c.detail }}</p>{% endif %}</article>
 {% endfor %}</section>{% endif %}{% endfor %}
 <section>
 <h2>{{ t.langues }}</h2>

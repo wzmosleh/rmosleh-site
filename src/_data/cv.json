@@ -205,6 +205,19 @@
       "niveau_en": "good level, spoken and written"
     }
   ],
-  "certificats": [],
+  "certificats": [
+    {
+      "annee": "",
+      "titre": "Intelligence artificielle",
+      "titre_en": "Artificial intelligence",
+      "detail": "Samsung"
+    },
+    {
+      "annee": "",
+      "titre": "Machine learning et deep learning",
+      "titre_en": "Machine learning and deep learning",
+      "detail": "Samsung"
+    }
+  ],
   "publications": []
 }
