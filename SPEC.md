@@ -42,7 +42,7 @@ Présentation de la page CV :
 - expérience et formation de la plus récente à la plus ancienne, dates à droite ;
 - ordre : profil, expérience, formation, compétences, réalisations, langues ;
 - compétences par groupes (pédagogie, programmation, web, conception et données, IA, systèmes et réseaux), sans note ni barre de niveau ;
-- le projet de doctorat n'apparaît pas dans le CV tant qu'il n'a pas commencé ;
+- aucune mention d'un doctorat, ni dans le CV ni ailleurs sur le site, tant qu'il n'a pas commencé ;
 - impression propre en noir et blanc, en A4.
 
 Le PDF est généré à partir des mêmes données (pas de double saisie).
@@ -100,7 +100,7 @@ Exemple : « Contrôle écrit d'algorithmique, DUT RC S1 et DUT SDIA S1, mercred
   - 2011 : BTS Génie informatique ;
   - 2012 : certificat du Centre pédagogique régional (CPR) de Settat ;
   - 2021 : licence en informatique, Université Privée de Marrakech ;
-  - 2023 : master Ingénierie pédagogique multimédia, ENS Tétouan.
+  - 2023 : master Ingénierie pédagogique et multimédia, ENS Tétouan.
 - Expérience :
   - enseignant d'informatique au collège et au lycée de 2012 à 2019 ;
   - enseignant en BTS SRI depuis 2019, au Lycée Lissane Eddine Ben Al Khatib, Laâyoune ;
@@ -120,7 +120,6 @@ Exemple : « Contrôle écrit d'algorithmique, DUT RC S1 et DUT SDIA S1, mercred
   - intelligence artificielle, machine learning, deep learning ;
   - réseaux, télécommunications, Linux.
 - Langues : arabe, français, anglais.
-- Recherche : projet de doctorat en intelligence artificielle, lié à la didactique de l'informatique.
 - À ne pas publier : date de naissance, adresse personnelle.
 
 ## 4. Vérifications avant de dire que c'est fini

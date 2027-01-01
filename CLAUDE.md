@@ -8,7 +8,6 @@
   - Enseignant d'informatique et de mathématiques à Laâyoune (Maroc).
   - Vacataire à l'École Supérieure de Technologie de Laâyoune (EST, Université Ibn Zohr) : algorithmique et langage C en DUT.
   - Enseignant en BTS SRI au Lycée Lissane Eddine Ben Al Khatib.
-  - Projet de doctorat en intelligence artificielle.
 - Il écrit en darija, en arabe et en français. Réponds-lui en darija ou en arabe simple, avec des phrases courtes.
 - Le site est sa vitrine professionnelle officielle. C'est le lien qu'il met sur LinkedIn, sur son CV et partout où on lui demande un site personnel.
 - Le site présente :

@@ -1,8 +1,8 @@
 {
   "accroche_fr": "Professeur d’informatique en BTS et DUT, développeur d’applications scolaires",
   "accroche_en": "Computer science teacher in higher education, developer of school applications",
-  "profil_fr": "Enseignant d’informatique depuis 2012, au collège et au lycée, puis en BTS et en DUT. Cours d’algorithmique, de programmation, de bases de données et d’architecture des ordinateurs ; a aussi enseigné le machine learning et le deep learning. Titulaire d’un master en ingénierie pédagogique multimédia. Conçoit des applications de gestion pour les enseignants et les établissements scolaires.",
-  "profil_en": "Computer science teacher since 2012, first in secondary schools, then with BTS and DUT students. Teaches algorithms, programming, databases and computer architecture; has also taught machine learning and deep learning. Master’s degree in multimedia instructional design. Builds management applications for teachers and schools.",
+  "profil_fr": "Enseignant d’informatique depuis 2012, au collège et au lycée, puis en BTS et en DUT. Cours d’algorithmique, de programmation, de bases de données et d’architecture des ordinateurs ; a aussi enseigné le machine learning et le deep learning. Titulaire d’un master en ingénierie pédagogique et multimédia. Conçoit des applications de gestion pour les enseignants et les établissements scolaires.",
+  "profil_en": "Computer science teacher since 2012, first in secondary schools, then with BTS and DUT students. Teaches algorithms, programming, databases and computer architecture; has also taught machine learning and deep learning. Master’s degree in instructional design and multimedia. Builds management applications for teachers and schools.",
   "experience": [
     {
       "de": "2019",
@@ -38,8 +38,8 @@
   "formation": [
     {
       "annee": "2023",
-      "diplome_fr": "Master Ingénierie pédagogique multimédia",
-      "diplome_en": "Master’s degree in multimedia instructional design",
+      "diplome_fr": "Master Ingénierie pédagogique et multimédia",
+      "diplome_en": "Master’s degree in instructional design and multimedia",
       "etablissement_fr": "École Normale Supérieure",
       "etablissement_en": "École Normale Supérieure",
       "ville_fr": "Tétouan",
@@ -97,11 +97,11 @@
       "groupe_fr": "Pédagogie",
       "groupe_en": "Teaching",
       "elements_fr": [
-        "Ingénierie pédagogique multimédia",
+        "Ingénierie pédagogique et multimédia",
         "Didactique de l’informatique"
       ],
       "elements_en": [
-        "Multimedia instructional design",
+        "Instructional design and multimedia",
         "Computer science education"
       ]
     },
