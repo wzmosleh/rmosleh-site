@@ -1,0 +1,35 @@
+backend:
+  name: github
+  repo: wzmosleh/rmosleh-site
+  branch: main
+
+media_folder: src/images
+public_folder: /images
+
+collections:
+  - name: reglages
+    label: Réglages
+    files:
+      - name: profil
+        label: Profil
+        file: src/_data/profil.json
+        format: json
+        fields:
+          - { name: nom, label: Nom complet, widget: string }
+          - { name: titre_fr, label: Titre affiché (français), widget: string }
+          - { name: titre_ar, label: Titre affiché (arabe), widget: string }
+          - { name: intro_fr, label: Présentation (français), widget: text }
+          - { name: intro_ar, label: Présentation (arabe), widget: text }
+          - { name: photo, label: Photo, widget: image, required: false }
+          - { name: courriel, label: Courriel, widget: string }
+          - { name: telephone, label: Téléphone, widget: string, required: false }
+          - { name: afficher_telephone, label: Afficher le téléphone sur le site, widget: boolean, default: false, required: false }
+          - { name: linkedin, label: LinkedIn, widget: string, required: false }
+          - { name: github, label: GitHub, widget: string, required: false }
+          - name: liens
+            label: Autres liens
+            widget: list
+            required: false
+            fields:
+              - { name: nom, label: Nom du lien, widget: string }
+              - { name: adresse, label: Adresse, widget: string }

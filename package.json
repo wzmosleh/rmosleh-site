@@ -1,0 +1,17 @@
+{
+  "name": "rmosleh-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "3.2.0",
+    "@fontsource/amiri": "6.0.2",
+    "@fontsource/noto-naskh-arabic": "6.0.1",
+    "@fontsource/source-sans-3": "6.0.2",
+    "@fontsource/source-serif-4": "6.0.3",
+    "@sveltia/cms": "5.29.0"
+  }
+}

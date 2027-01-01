@@ -1,0 +1,6 @@
+<footer class="pied">
+<h2>{{ textes[lang].contact }}</h2>
+<p>{{ textes[lang].courriel }}{{ ':' if lang == 'ar' else ' :' }} <a href="mailto:{{ profil.courriel }}" dir="ltr">{{ profil.courriel }}</a></p>
+{% if profil.afficher_telephone and profil.telephone %}<p dir="ltr">{{ profil.telephone }}</p>{% endif %}
+<p class="liens">{% if profil.linkedin %}<a href="{{ profil.linkedin }}">LinkedIn</a> {% endif %}{% if profil.github %}<a href="{{ profil.github }}">GitHub</a>{% endif %}{% for l in profil.liens %} <a href="{{ l.adresse }}">{{ l.nom }}</a>{% endfor %}</p>
+</footer>
