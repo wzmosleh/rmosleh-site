@@ -1,16 +1,16 @@
 {
   "accroche_fr": "Professeur d’informatique en centre de BTS et EST-Laâyoune",
   "accroche_en": "Computer science teacher, BTS centre and EST-Laâyoune",
-  "profil_fr": "Enseignant d’informatique depuis 2012, au collège et au lycée, puis en BTS et en DUT. Cours d’algorithmique, de programmation, de bases de données et d’architecture des ordinateurs ; a aussi enseigné le machine learning et le deep learning. Titulaire d’un master en ingénierie pédagogique et multimédia. S’intéresse à l’application de l’intelligence artificielle dans l’enseignement.",
-  "profil_en": "Computer science teacher since 2012, first in secondary schools, then with BTS and DUT students. Teaches algorithms, programming, databases and computer architecture; has also taught machine learning and deep learning. Master’s degree in instructional design and multimedia. Interested in applying artificial intelligence in education.",
+  "profil_fr": "Enseignant d’informatique depuis 2012, au collège et au lycée, puis en centre de BTS et à l’EST Laâyoune. Cours d’algorithmique, de programmation, de bases de données et d’architecture des ordinateurs ; a aussi enseigné le machine learning et le deep learning. Titulaire d’un master en ingénierie pédagogique et multimédia. S’intéresse à l’application de l’intelligence artificielle dans l’enseignement.",
+  "profil_en": "Computer science teacher since 2012, first in secondary schools, then at a BTS centre and at EST Laâyoune. Teaches algorithms, programming, databases and computer architecture; has also taught machine learning and deep learning. Master’s degree in instructional design and multimedia. Interested in applying artificial intelligence in education.",
   "experience": [
     {
       "de": "2026",
       "a": "",
-      "poste_fr": "Professeur vacataire en DUT",
-      "poste_en": "Part-time lecturer, DUT programmes",
-      "etablissement_fr": "École Supérieure de Technologie (EST), Laâyoune",
-      "etablissement_en": "École Supérieure de Technologie (EST), Laâyoune",
+      "poste_fr": "Professeur vacataire à l’EST Laâyoune",
+      "poste_en": "Part-time lecturer, EST Laâyoune",
+      "etablissement_fr": "École Supérieure de Technologie, Université Ibn Zohr",
+      "etablissement_en": "École Supérieure de Technologie, Université Ibn Zohr",
       "description_fr": "DUT Réseaux et Cybersécurité : algorithmique et programmation en langage C.\nDUT Sciences des Données et Intelligence Artificielle : algorithmique et programmation en langage C.",
       "description_en": "DUT in Networks and Cybersecurity: algorithms and programming in C.\nDUT in Data Science and Artificial Intelligence: algorithms and programming in C."
     },
